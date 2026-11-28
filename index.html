@@ -276,6 +276,27 @@ a{color:inherit;text-decoration:none}
 .journey .stage-legend{margin-top:26px}
 @media (prefers-reduced-motion:reduce){.jimg{clip-path:none}.jimg img{transform:none}}
 .journey .track-line{left:42px;right:calc((100% - 120px)/4 - 42px);width:auto}
+
+/* fee */
+.inv-split .irow,.irow{grid-template-columns:60px minmax(0,1fr) 170px}
+@media (max-width:900px){.inv-split .irow{grid-template-columns:40px minmax(0,1fr) 110px}}
+.fee{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,4vw,70px);align-items:end;padding-top:clamp(30px,4vh,48px)}
+.fee .mono{font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}
+.fee .stack{font-size:clamp(20px,1.7vw,26px);line-height:1.35;color:var(--bone);max-width:30ch}
+.fee-amt{text-align:right;border-top:1px solid var(--sage);padding-top:18px}
+.fee .amt{font-family:Corm,serif;font-weight:300;font-size:clamp(40px,4vw,62px);line-height:1;letter-spacing:.01em;color:var(--bone);white-space:nowrap}
+.fee .note-fee{font-size:clamp(16px,1.2vw,19px);color:var(--sage);margin-top:12px;max-width:26ch;margin-left:auto}
+@media (max-width:900px){.fee{grid-template-columns:minmax(0,1fr)}.fee-amt{text-align:left}.fee .note-fee{margin-left:0}}
+@media (max-width:900px){
+.inv-split{grid-template-columns:minmax(0,1fr)!important}
+.inv-split .inv-img{max-width:100%;aspect-ratio:16/9}
+.inv-split .irow{grid-template-columns:34px minmax(0,1fr) auto;gap:10px}
+.inv-split .irow .mono{font-size:10px;letter-spacing:.12em;white-space:nowrap}
+.inv-split .irow .serif{font-size:22px}
+
+}
+.pillar{min-width:0}
+@media (max-width:900px){.fig-pillars{gap:8px}.pillar{padding:12px}.pillar .serif{font-size:18px;overflow-wrap:anywhere}}
 </style></head>
 <body class="loading">
 <div class="grain"></div>
@@ -549,9 +570,10 @@ a{color:inherit;text-decoration:none}
 </section>
 <section class="invest forest" data-sec="Investment">
   <div class="wrap inv-split"><figure class="clipimg r45 inv-img" data-clip><img src="assets/img/jetcabin.jpg" alt="" loading="lazy"></figure><div><p class="mono label">08 — Investment</p><h2 class="h2">Investment</h2>
-  <div class="itable"><div class="irow head"><span class="mono">No.</span><span class="mono">Section</span><span class="mono">Scope</span><span class="mono">Investment</span></div>
-  <div class="irow"><span class="serif sage">01</span><span class="serif">Corporate Identity Guide</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">02</span><span class="serif">Brand Identity Guide</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">03</span><span class="serif">Branded Website</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">04</span><span class="serif">Branded Social Media</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">05</span><span class="serif">Brand Book &amp; Playbooks</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">06</span><span class="serif">Service &amp; Brand Alignment</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">07</span><span class="serif">Opening Launch Plan</span><span class="mono">8 deliverables</span><span class="blank"></span></div>
-  <div class="irow total"><span></span><span class="mono">Total</span><span class="mono">47 deliverables</span><span class="blank strong"></span></div></div></div></div>
+  <div class="itable"><div class="irow head"><span class="mono">No.</span><span class="mono">Section</span><span class="mono">Scope</span></div>
+  <div class="irow"><span class="serif sage">01</span><span class="serif">Corporate Identity Guide</span><span class="mono">7 deliverables</span></div><div class="irow"><span class="serif sage">02</span><span class="serif">Brand Identity Guide</span><span class="mono">7 deliverables</span></div><div class="irow"><span class="serif sage">03</span><span class="serif">Branded Website</span><span class="mono">6 deliverables</span></div><div class="irow"><span class="serif sage">04</span><span class="serif">Branded Social Media</span><span class="mono">6 deliverables</span></div><div class="irow"><span class="serif sage">05</span><span class="serif">Brand Book &amp; Playbooks</span><span class="mono">7 deliverables</span></div><div class="irow"><span class="serif sage">06</span><span class="serif">Service &amp; Brand Alignment</span><span class="mono">6 deliverables</span></div><div class="irow"><span class="serif sage">07</span><span class="serif">Opening Launch Plan</span><span class="mono">8 deliverables</span></div>
+  </div>
+  <div class="fee"><div><p class="mono sage">Everything in this file, from the first definition to the opening</p><p class="serif stack">7 workstreams · 47 deliverables<br>3 months of content · a launch film<br>Persian and English throughout</p></div><div class="fee-amt"><p class="mono sage">One fixed fee</p><p class="amt">AED 175,000</p><p class="serif it note-fee">Under AED 3,800 per deliverable. No hourly billing and no extras.</p></div></div></div></div>
 </section>
 
 <section class="finale" data-sec="End of file">
