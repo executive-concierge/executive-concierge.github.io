@@ -238,6 +238,24 @@ a{color:inherit;text-decoration:none}
 .cocard.more{background:var(--forest);justify-content:flex-end}.cocard.more:hover{background:#15251c}.cocard.more .co-model{font-style:italic;color:var(--pale)}
 .take li>span:last-child .serif{display:block;font-size:clamp(24px,2.2vw,36px);line-height:1.2}
 .cm-img{aspect-ratio:16/7}
+/* related images */
+.clipimg{position:relative;overflow:hidden;margin:0;background:#0b0f0c}
+.clipimg img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.clipimg.r43{aspect-ratio:4/3}.clipimg.r45{aspect-ratio:4/5}.clipimg.wide{aspect-ratio:21/9;margin:clamp(30px,5vh,60px) 0}
+.case .clipimg{margin-bottom:22px}
+.jstrip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:70px}
+.jstrip figcaption{position:absolute;left:14px;bottom:12px;color:var(--bone);text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.file-top{grid-template-columns:minmax(0,7fr) minmax(0,5fr)!important}
+.file-top.rev{grid-template-columns:minmax(0,5fr) minmax(0,7fr)!important}.file-top.rev .ft-img{order:-1}.file-top.rev .brief{order:0}
+.file-top.big{grid-template-columns:minmax(0,1fr)!important}
+.ft-text{display:flex;flex-direction:column;gap:40px}
+.ft-img{position:sticky;top:12vh}
+.inv-split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(40px,6vw,100px);align-items:start}
+@media (max-width:900px){.jstrip{grid-template-columns:1fr 1fr}.inv-split{grid-template-columns:minmax(0,1fr)}.ft-img{position:relative;top:0}.file-top.rev .ft-img{order:0}}
+@media (prefers-reduced-motion:reduce){.clipimg img{transform:none}[data-clip]{clip-path:none!important}}
+.inv-split{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}
+.inv-split .irow{grid-template-columns:60px minmax(0,1fr) 170px minmax(140px,260px)}
+@media (max-width:900px){.inv-split .irow{grid-template-columns:40px minmax(0,1fr) 110px}}
 </style></head>
 <body class="loading">
 <div class="grain"></div>
@@ -265,7 +283,7 @@ a{color:inherit;text-decoration:none}
     <p class="mono label">01 — Introduction</p>
     <p class="statement scrub"><span class="w"><span>Most</span></span> <span class="w"><span>business</span></span> <span class="w"><span>problems</span></span> <span class="w"><span>have</span></span> <span class="w"><span>a</span></span> <span class="w"><span>desk,</span></span> <span class="w"><span>a</span></span> <span class="w"><span>department</span></span> <span class="w"><span>or</span></span> <span class="w"><span>a</span></span> <span class="w"><span>form</span></span> <span class="w"><span>that</span></span> <span class="w"><span>deals</span></span> <span class="w"><span>with</span></span> <span class="w"><span>them.</span></span></p>
     <p class="turn it"><span class="w"><span>Some</span></span> <span class="w"><span>do</span></span> <span class="w"><span>not.</span></span></p>
-    <div class="cases"><div class="case" data-reveal><span class="mono">Case 01</span><p class="serif"><b>A shipment</b> has to cross a border this week.</p></div><div class="case" data-reveal><span class="mono">Case 02</span><p class="serif"><b>An aircraft</b> has to take off while the airspace is closed.</p></div><div class="case" data-reveal><span class="mono">Case 03</span><p class="serif"><b>A permit or a guarantee</b> is stuck in a queue that will take a month to clear.</p></div></div>
+    <div class="cases"><div class="case"><figure class="clipimg r43" data-clip><img src="assets/img/passport.jpg" alt="" loading="lazy"></figure><span class="mono">Case 01</span><p class="serif"><b>A shipment</b> has to cross a border this week.</p></div><div class="case"><figure class="clipimg r43" data-clip><img src="assets/img/airstair.jpg" alt="" loading="lazy"></figure><span class="mono">Case 02</span><p class="serif"><b>An aircraft</b> has to take off while the airspace is closed.</p></div><div class="case"><figure class="clipimg r43" data-clip><img src="assets/img/folder.jpg" alt="" loading="lazy"></figure><span class="mono">Case 03</span><p class="serif"><b>A permit or a guarantee</b> is stuck in a queue that will take a month to clear.</p></div></div>
     <div class="cols2 body"><p data-reveal>The Executive Concierge is built for those situations. Senior leaders bring a problem of scale to one office, and the office takes it until it is resolved.</p><p data-reveal>Clients will judge a service like this on whether they can trust it with something that matters. Our job is to make that trust visible and repeatable: in the name and the identity, in how the team speaks and behaves, and in how every request is handled from the first meeting to the last follow-up.</p><p data-reveal>The pages that follow describe how we would build the brand and what each part of the work will do for the Concierge.</p></div>
   </div>
 </section>
@@ -294,6 +312,7 @@ a{color:inherit;text-decoration:none}
       <h2 class="h2">How a request <i class="moss">travels</i></h2>
       <div class="track"><svg class="track-line" viewBox="0 0 1000 4" preserveAspectRatio="none"><line x1="0" y1="2" x2="1000" y2="2"/></svg>
       <div class="node" data-i="0"><span class="ring serif">1</span><span class="mono">Stage 01</span><h3 class="serif">Receive</h3><p class="body">A senior executive meets the team and files the request.</p></div><div class="node" data-i="1"><span class="ring serif">2</span><span class="mono">Stage 02</span><h3 class="serif">Review</h3><p class="body">The request is assessed at a senior level.</p></div><div class="node" data-i="2"><span class="ring serif">3</span><span class="mono">Stage 03</span><h3 class="serif">Resolve</h3><p class="body">The Concierge acts through its own reach and trusted partners.</p></div><div class="node" data-i="3"><span class="ring serif">4</span><span class="mono">Stage 04</span><h3 class="serif">Close</h3><p class="body">The client receives a final report, and the file is closed.</p></div></div>
+      <div class="jstrip"><figure class="clipimg r45" data-clip><img src="assets/img/walnut.jpg" alt="" loading="lazy"><figcaption class="mono">01 · Receive</figcaption></figure><figure class="clipimg r45" data-clip><img src="assets/img/reading.jpg" alt="" loading="lazy"><figcaption class="mono">02 · Review</figcaption></figure><figure class="clipimg r45" data-clip><img src="assets/img/jetcabin.jpg" alt="" loading="lazy"><figcaption class="mono">03 · Resolve</figcaption></figure><figure class="clipimg r45" data-clip><img src="assets/img/envelope.jpg" alt="" loading="lazy"><figcaption class="mono">04 · Close</figcaption></figure></div>
       <div class="stage-legend mono"><span>Front stage → seen by the client</span><span>Back stage → handled by the Concierge and its partners</span></div>
     </div>
   </div>
@@ -359,8 +378,12 @@ a{color:inherit;text-decoration:none}
 <section class="sec-file paper" data-sec="01 — Corporate Identity Guide">
   <div class="wrap">
     <div class="file-top ">
-      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A complete corporate visual identity: the logo and everything that carries it.</p></div>
-      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>The logo comes late in this process. First we agree on who the Concierge is, what it promises and to whom, and we turn that into a single concept.</p><p class="body" data-reveal>The identity grows from the concept, so the mark, the typography and the detail on a membership card all say the same thing. We then document the system precisely enough that a printer, an architect or a new designer can apply it without asking us.</p></div>
+      <div class="ft-text">
+        <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A complete corporate visual identity: the logo and everything that carries it.</p></div>
+        
+        <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>The logo comes late in this process. First we agree on who the Concierge is, what it promises and to whom, and we turn that into a single concept.</p><p class="body" data-reveal>The identity grows from the concept, so the mark, the typography and the detail on a membership card all say the same thing. We then document the system precisely enough that a printer, an architect or a new designer can apply it without asking us.</p></div>
+      </div>
+      <figure class="clipimg r45 ft-img" data-clip><img src="assets/img/deskpen.jpg" alt="" loading="lazy"></figure>
     </div>
     <div class="file-mid ">
       <div class="figure"><p class="mono label">Fig. 01</p><div class='fig-chain'><div class='step' data-reveal><span class='mono'>Step 01</span><span class='serif'>Definition</span></div><div class='step' data-reveal><span class='mono'>Step 02</span><span class='serif'>Concept</span></div><div class='step' data-reveal><span class='mono'>Step 03</span><span class='serif'>Identity</span></div><div class='step last' data-reveal><span class='mono'>Step 04</span><span class='serif'>Guidelines</span></div></div></div>
@@ -377,8 +400,12 @@ a{color:inherit;text-decoration:none}
 <section class="sec-file forest" data-sec="02 — Brand Identity Guide">
   <div class="wrap">
     <div class="file-top rev">
-      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A framework that translates the identity into architecture and into the way the brand communicates.</p></div>
-      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Most clients will form their view of the Concierge in its office, before they read anything it has written. We translate the concept into the physical space: materials, light, proportion, and the route a client takes from the entrance to the meeting table.</p><p class="body" data-reveal>Alongside that we define the voice, meaning how the Concierge speaks, writes and listens. Architects, staff and partners then work from one shared framework.</p></div>
+      <div class="ft-text">
+        <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A framework that translates the identity into architecture and into the way the brand communicates.</p></div>
+        
+        <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Most clients will form their view of the Concierge in its office, before they read anything it has written. We translate the concept into the physical space: materials, light, proportion, and the route a client takes from the entrance to the meeting table.</p><p class="body" data-reveal>Alongside that we define the voice, meaning how the Concierge speaks, writes and listens. Architects, staff and partners then work from one shared framework.</p></div>
+      </div>
+      <figure class="clipimg r45 ft-img" data-clip><img src="assets/img/doorway.jpg" alt="" loading="lazy"></figure>
     </div>
     <div class="file-mid rev">
       <div class="figure"><p class="mono label">Fig. 02</p><svg class='fig-triad' viewBox='0 0 520 330'><g fill='none' stroke='currentColor' stroke-width='1.2'>
@@ -398,8 +425,12 @@ a{color:inherit;text-decoration:none}
 <section class="sec-file paper" data-sec="03 — Branded Website">
   <div class="wrap">
     <div class="file-top  big">
-      <div class="brief big" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A website that carries the brand.</p></div>
-      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>A senior visitor decides within seconds whether a site is credible. Ours has to win that judgement, explain the offer plainly and make the first request easy.</p><p class="body" data-reveal>We design the visitor&#x27;s journey before the pages, write the content in the brand&#x27;s own voice, and build a site that reads as calmly on a phone as on a large screen.</p></div>
+      <div class="ft-text">
+        <div class="brief big" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A website that carries the brand.</p></div>
+        <figure class="clipimg wide" data-clip><img src="assets/img/reading.jpg" alt="" loading="lazy"></figure>
+        <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>A senior visitor decides within seconds whether a site is credible. Ours has to win that judgement, explain the offer plainly and make the first request easy.</p><p class="body" data-reveal>We design the visitor&#x27;s journey before the pages, write the content in the brand&#x27;s own voice, and build a site that reads as calmly on a phone as on a large screen.</p></div>
+      </div>
+      
     </div>
     <div class="file-mid ">
       <div class="figure"><p class="mono label">Fig. 03</p><div class='fig-pillars'><div class='pillar p0' style='--h:40%'><span class='mono'>01</span><span class='serif'>Earn trust in seconds</span></div><div class='pillar p1' style='--h:70%'><span class='mono'>02</span><span class='serif'>Explain the offer plainly</span></div><div class='pillar p2' style='--h:100%'><span class='mono'>03</span><span class='serif'>Make the first request easy</span></div></div></div>
@@ -416,8 +447,12 @@ a{color:inherit;text-decoration:none}
 <section class="sec-file ink" data-sec="04 — Branded Social Media">
   <div class="wrap">
     <div class="file-top rev">
-      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A planned programme of videos, photo posts and content for Instagram.</p></div>
-      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Senior decision-makers ignore busy feeds. We plan a smaller number of posts, each with a clear purpose, built around a few content pillars and produced to the same visual standard as the identity.</p><p class="body" data-reveal>The calendar is set in advance to support the launch and carry the brand through the months after it.</p></div>
+      <div class="ft-text">
+        <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A planned programme of videos, photo posts and content for Instagram.</p></div>
+        
+        <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Senior decision-makers ignore busy feeds. We plan a smaller number of posts, each with a clear purpose, built around a few content pillars and produced to the same visual standard as the identity.</p><p class="body" data-reveal>The calendar is set in advance to support the launch and carry the brand through the months after it.</p></div>
+      </div>
+      <figure class="clipimg r45 ft-img" data-clip><img src="assets/img/sculpture.jpg" alt="" loading="lazy"></figure>
     </div>
     <div class="file-mid rev">
       <div class="figure"><p class="mono label">Fig. 04</p><div class='fig-numbers'><div class='num big'><span class='serif count' data-to='12'>12</span><span class='mono'>photo posts / month</span></div><div class='num big'><span class='serif count' data-to='4'>04</span><span class='mono'>videos / month</span></div><div class='num big'><span class='serif count' data-to='8'>08</span><span class='mono'>story sets / month</span></div><div class='num'><span class='serif count' data-to='3'>03</span><span class='mono'>months planned</span></div><div class='num'><span class='serif count' data-to='1'>01</span><span class='mono'>brand film</span></div></div></div>
@@ -434,8 +469,12 @@ a{color:inherit;text-decoration:none}
 <section class="sec-file paper" data-sec="05 — Brand Book &amp; Playbooks">
   <div class="wrap">
     <div class="file-top ">
-      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A brand book from which the communications playbook and the behavioural branding foundations and implementation can be drawn, with a meaningful translation into the marketing and sales book and into communication with clients and suppliers.</p></div>
-      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>We write the master reference first. From it we draw a set of practical playbooks, each written for the people who will use it: leadership, the Concierge team, sales and marketing, and the suppliers who deliver work under the brand&#x27;s name.</p><p class="body" data-reveal>Every principle comes with examples, scripts and real situations, so the team can apply it from the first day.</p></div>
+      <div class="ft-text">
+        <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A brand book from which the communications playbook and the behavioural branding foundations and implementation can be drawn, with a meaningful translation into the marketing and sales book and into communication with clients and suppliers.</p></div>
+        
+        <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>We write the master reference first. From it we draw a set of practical playbooks, each written for the people who will use it: leadership, the Concierge team, sales and marketing, and the suppliers who deliver work under the brand&#x27;s name.</p><p class="body" data-reveal>Every principle comes with examples, scripts and real situations, so the team can apply it from the first day.</p></div>
+      </div>
+      <figure class="clipimg r45 ft-img" data-clip><img src="assets/img/notebook.jpg" alt="" loading="lazy"></figure>
     </div>
     <div class="file-mid ">
       <div class="figure"><p class="mono label">Fig. 05</p><div class='fig-tree'><div class='root serif'><span class='mono'>The source</span>Master brand book</div><div class='branches'><div class='leaf' data-reveal><span class='mono'>Playbook 01</span><span class='serif'>Leadership</span></div><div class='leaf' data-reveal><span class='mono'>Playbook 02</span><span class='serif'>Concierge team</span></div><div class='leaf' data-reveal><span class='mono'>Playbook 03</span><span class='serif'>Sales &amp; marketing</span></div><div class='leaf' data-reveal><span class='mono'>Playbook 04</span><span class='serif'>Suppliers</span></div></div></div></div>
@@ -452,8 +491,12 @@ a{color:inherit;text-decoration:none}
 <section class="sec-file forest" data-sec="06 — Service &amp; Brand Alignment">
   <div class="wrap">
     <div class="file-top rev">
-      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">How the defined brand is reflected in service management, through a service blueprint matrix, requirements and processing.</p></div>
-      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Many brand projects end once the guidelines are signed off. For a service business, this is the part that decides whether the brand holds.</p><p class="body" data-reveal>We map each core service from the client&#x27;s first call to the final report: what the client sees, what happens behind the scenes, and who is responsible at each step. We check every step against the brand promise, then write the requirements and processing rules so that the same standard is met whoever handles the request.</p></div>
+      <div class="ft-text">
+        <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">How the defined brand is reflected in service management, through a service blueprint matrix, requirements and processing.</p></div>
+        
+        <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Many brand projects end once the guidelines are signed off. For a service business, this is the part that decides whether the brand holds.</p><p class="body" data-reveal>We map each core service from the client&#x27;s first call to the final report: what the client sees, what happens behind the scenes, and who is responsible at each step. We check every step against the brand promise, then write the requirements and processing rules so that the same standard is met whoever handles the request.</p></div>
+      </div>
+      <figure class="clipimg r45 ft-img" data-clip><img src="assets/img/card.jpg" alt="" loading="lazy"></figure>
     </div>
     <div class="file-mid rev wide">
       <div class="figure"><p class="mono label">Fig. 06</p><div class='fig-blueprint'><div class='bp-row head'><span></span><span class='mono'>Stage 01 · First call</span><span class='mono'>Stage 02 · Review</span><span class='mono'>Stage 03 · Resolution</span><span class='mono'>Stage 04 · Final report</span></div><div class='bp-row'><span class='mono lane'>Client actions</span><span class='cell front' data-reveal>Calls or writes one number</span><span class='cell front' data-reveal>Answers a few precise questions</span><span class='cell front' data-reveal>Receives updates at agreed points</span><span class='cell front' data-reveal>Receives a closing report</span></div><div class='bp-row'><span class='mono lane'>Front stage</span><span class='cell front' data-reveal>Senior contact takes the brief</span><span class='cell front' data-reveal>Confirms scope and timing</span><span class='cell front' data-reveal>Single point of contact throughout</span><span class='cell front' data-reveal>Hands over and closes the file</span></div><div class='bp-row vis'><span class='mono lane'>Back stage</span><span class='cell' data-reveal>Request is logged and graded</span><span class='cell' data-reveal>Partners are briefed and checked</span><span class='cell' data-reveal>Specialists execute in parallel</span><span class='cell' data-reveal>File is archived and reviewed</span></div><div class='bp-row'><span class='mono lane'>Support</span><span class='cell' data-reveal>Request system and scripts</span><span class='cell' data-reveal>Supplier standards</span><span class='cell' data-reveal>Escalation rules</span><span class='cell' data-reveal>Quality measures</span></div><p class='mono note'>- - - Line of visibility: above it the client sees the work, below it the Concierge and its partners do it. Illustrative.</p></div></div>
@@ -470,8 +513,12 @@ a{color:inherit;text-decoration:none}
 <section class="sec-file ink" data-sec="07 — Opening Launch Plan">
   <div class="wrap">
     <div class="file-top  big">
-      <div class="brief big" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A launch plan for the opening.</p></div>
-      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>We launch in stages. The team comes first, so they can speak for the brand before anyone else hears of it. A selected circle of clients follows, by invitation, and the wider market comes last.</p><p class="body" data-reveal>Each stage has its own message, materials and measure of success.</p></div>
+      <div class="ft-text">
+        <div class="brief big" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A launch plan for the opening.</p></div>
+        <figure class="clipimg wide" data-clip><img src="assets/img/rearcabin.jpg" alt="" loading="lazy"></figure>
+        <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>We launch in stages. The team comes first, so they can speak for the brand before anyone else hears of it. A selected circle of clients follows, by invitation, and the wider market comes last.</p><p class="body" data-reveal>Each stage has its own message, materials and measure of success.</p></div>
+      </div>
+      
     </div>
     <div class="file-mid  wide">
       <div class="figure"><p class="mono label">Fig. 07</p><div class='fig-phases'><div class='phase' data-reveal><span class='dot'></span><span class='mono'>Phase 01</span><span class='serif'>The team</span></div><div class='phase' data-reveal><span class='dot'></span><span class='mono'>Phase 02</span><span class='serif'>Selected clients</span></div><div class='phase' data-reveal><span class='dot'></span><span class='mono'>Phase 03</span><span class='serif'>The market</span></div><div class='phase then' data-reveal><span class='dot'></span><span class='mono'>Then</span><span class='serif it'>The first 30 days of follow-up and measurement</span></div></div></div>
@@ -481,10 +528,10 @@ a{color:inherit;text-decoration:none}
   </div>
 </section>
 <section class="invest forest" data-sec="Investment">
-  <div class="wrap"><p class="mono label">08 — Investment</p><h2 class="h2">Investment</h2>
+  <div class="wrap inv-split"><figure class="clipimg r45 inv-img" data-clip><img src="assets/img/jetcabin.jpg" alt="" loading="lazy"></figure><div><p class="mono label">08 — Investment</p><h2 class="h2">Investment</h2>
   <div class="itable"><div class="irow head"><span class="mono">No.</span><span class="mono">Section</span><span class="mono">Scope</span><span class="mono">Investment</span></div>
   <div class="irow"><span class="serif sage">01</span><span class="serif">Corporate Identity Guide</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">02</span><span class="serif">Brand Identity Guide</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">03</span><span class="serif">Branded Website</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">04</span><span class="serif">Branded Social Media</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">05</span><span class="serif">Brand Book &amp; Playbooks</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">06</span><span class="serif">Service &amp; Brand Alignment</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">07</span><span class="serif">Opening Launch Plan</span><span class="mono">8 deliverables</span><span class="blank"></span></div>
-  <div class="irow total"><span></span><span class="mono">Total</span><span class="mono">47 deliverables</span><span class="blank strong"></span></div></div></div>
+  <div class="irow total"><span></span><span class="mono">Total</span><span class="mono">47 deliverables</span><span class="blank strong"></span></div></div></div></div>
 </section>
 
 <section class="finale" data-sec="End of file">
@@ -577,6 +624,12 @@ $$('.plate').forEach(p=>{
   const tl=gsap.timeline({scrollTrigger:{trigger:p,start:'top bottom',end:'bottom bottom',scrub:true}});
   tl.to(clip,{clipPath:'inset(0% 0% 0% 0%)',ease:'none'},0).to(m,{scale:1,ease:'none'},0);
   gsap.from($('.plate-cap',p),{opacity:0,x:-30,duration:1,scrollTrigger:{trigger:p,start:'center 70%'}});
+});
+
+/* related images: clip reveal + slow zoom */
+$$('[data-clip]').forEach(f=>{const im=$('img',f);
+  gsap.fromTo(f,{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.4,ease:'power4.inOut',scrollTrigger:{trigger:f,start:'top 85%'}});
+  gsap.fromTo(im,{scale:1.25},{scale:1.02,ease:'none',scrollTrigger:{trigger:f,start:'top bottom',end:'bottom top',scrub:true}});
 });
 
 /* sticky media parallax */
