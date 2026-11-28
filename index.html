@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Executive Concierge — Brand Creation Proposal</title>
+<meta name="description" content="A confidential brand creation proposal for an executive concierge office.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%230e1913%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%23a8b8a4%22 font-family=%22serif%22 font-style=%22italic%22%3EEC%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/video/hero.mp4" as="video" type="video/mp4">
+<style>@font-face{font-family:Corm;src:url(assets/fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:Corm;src:url(assets/fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Corm;src:url(assets/fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Corm;src:url(assets/fonts/cormorant-garamond-latin-300-italic.woff2) format('woff2');font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:Corm;src:url(assets/fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Int;src:url(assets/fonts/inter-latin-300-normal.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:Int;src:url(assets/fonts/inter-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Mono;src:url(assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Mono;src:url(assets/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+:root{--ink:#090a09;--forest:#0e1913;--moss:#2f4a3c;--sage:#a8b8a4;--pale:#d5ddd1;--bone:#ece7dc;--paper:#f1ede4;--smoke:#878377;--ld:rgba(168,184,164,.24);--ll:rgba(9,10,9,.14);--pad:clamp(22px,6vw,120px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink)}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{overflow-x:clip;font-family:Int,system-ui,sans-serif;font-weight:300;color:var(--bone);background:var(--ink);-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums;overflow-x:hidden}
+body.loading{overflow:hidden}
+a{color:inherit;text-decoration:none}
+.mono{font-family:Mono,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.serif{font-family:Corm,serif;font-weight:400}
+.it,i.sage,i.moss,i.smoke{font-style:italic}
+.sage{color:var(--sage)}.moss{color:var(--moss)}.smoke{color:var(--smoke)}
+.body{font-size:clamp(15px,1.05vw,18px);line-height:1.72}
+.wrap{padding:clamp(80px,12vh,150px) var(--pad);max-width:1920px;margin:0 auto}
+.label{margin-bottom:18px;display:block}
+.h2{font-family:Corm;font-weight:300;font-size:clamp(46px,6vw,110px);line-height:.95;letter-spacing:-.01em;margin-bottom:40px}
+.paper{background:var(--paper);color:var(--ink)}.paper .label,.paper .mono{color:var(--moss)}.paper .body{color:#2b2a26}
+.forest{background:var(--forest)}.forest .label{color:var(--sage)}.forest .body{color:#cfcabd}
+.ink{background:var(--ink)}.ink .label{color:var(--sage)}.ink .body{color:#cfcabd}
+.grain{pointer-events:none;position:fixed;inset:-50%;z-index:90;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+/* loader */
+#loader{position:fixed;inset:0;z-index:200;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.ld-inner{width:min(560px,80vw)}
+.ld-line{color:var(--sage);margin-bottom:26px;min-height:1.2em}.caret{animation:blink .9s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.ld-bars i{display:block;height:14px;background:var(--bone);margin:8px 0;transform-origin:left;transform:scaleX(0)}
+.ld-bars i:nth-child(2){width:72%}.ld-bars i:nth-child(3){width:46%}
+.ld-count{margin-top:26px;color:var(--sage);text-align:right}
+/* ui */
+.ui{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;justify-content:space-between;padding:22px var(--pad);mix-blend-mode:difference;color:#e9e5da;pointer-events:none}.ui a{pointer-events:auto}
+.ui-sec{position:absolute;left:50%;transform:translateX(-50%)}
+.progress{position:fixed;right:18px;top:90px;bottom:90px;width:1px;background:rgba(213,221,209,.18);z-index:80;mix-blend-mode:difference}.progress i{display:block;width:100%;height:0;background:#e9e5da}
+/* hero */
+.hero{position:relative;height:100vh;height:100svh;overflow:hidden;display:flex;align-items:flex-end}
+.media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,25,19,.92) 0%,rgba(14,25,19,.55) 40%,rgba(9,10,9,.05) 75%),linear-gradient(0deg,rgba(9,10,9,.6),rgba(9,10,9,0) 40%)}
+.hero-inner{position:relative;padding:0 var(--pad) clamp(70px,12vh,140px);width:100%}
+.kicker{color:var(--sage);margin-bottom:clamp(20px,4vh,48px)}
+.redact{background:var(--bone);color:transparent;padding:0 .2em;transition:background .9s,color .9s}.redact.open{background:transparent;color:var(--bone)}
+.display{font-family:Corm;font-weight:300;font-size:clamp(70px,13vw,250px);line-height:.82;letter-spacing:-.02em}
+.display .line{display:block;overflow:hidden;padding-bottom:.06em}.display .line.it{padding-left:.06em}
+.c{display:inline-block;will-change:transform}.wd{display:inline-block;white-space:nowrap}
+.lead{font-size:clamp(20px,1.8vw,32px);line-height:1.35;color:#d9d4c8;max-width:620px;margin-top:clamp(24px,4vh,46px);padding-top:24px;border-top:1px solid var(--ld)}
+.meta{display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,70px);margin-top:clamp(28px,5vh,60px)}.meta dt{color:var(--sage);margin-bottom:8px}.meta dd{color:var(--bone)}
+.scroll-cue{position:absolute;right:var(--pad);bottom:clamp(70px,12vh,140px);color:var(--sage);display:flex;align-items:center;gap:14px}.scroll-cue i{width:1px;height:60px;background:var(--sage);display:block;animation:cue 2s infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+/* intro */
+.statement{font-family:Corm;font-weight:300;font-size:clamp(40px,5.6vw,104px);line-height:1;letter-spacing:-.01em;max-width:1500px}
+.w{display:inline-block;overflow:hidden;vertical-align:top}.w>span{display:inline-block}
+.scrub .w>span{opacity:.12}
+.turn{font-family:Corm;font-weight:300;font-size:clamp(60px,10vw,190px);line-height:1;color:var(--moss);margin:.1em 0 clamp(40px,8vh,90px)}
+.turn .w{padding-right:.05em}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-bottom:60px}
+.case{border-top:1px solid var(--ll);padding-top:20px}.case .mono{display:block;margin-bottom:14px}.case p{font-size:clamp(22px,1.9vw,32px);line-height:1.2}.case b{font-weight:500}
+.cols2{columns:2;column-gap:60px;max-width:1200px}.cols2 p{margin-bottom:16px;break-inside:avoid}
+/* plate */
+.plate{position:relative;height:130vh;background:var(--ink)}
+.plate-clip{position:sticky;top:0;height:100vh;overflow:hidden;clip-path:inset(18% 22% 18% 22%)}
+.plate-clip .media{transform:scale(1.25)}
+.plate-cap{position:absolute;left:var(--pad);bottom:40px;color:var(--pale);z-index:2}
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,110px);align-items:start}
+.split.rev{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.sticky-media{position:sticky;top:12vh;height:76vh;overflow:hidden}
+.sticky-media .media{transform:scale(1.15)}
+.media-frame{position:relative;overflow:hidden;height:70vh}.media-frame.tall{height:80vh}
+.status{color:var(--sage);margin:-20px 0 40px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.field{border:1px solid var(--ld);padding:32px 30px 28px;position:relative}
+.flabel{position:absolute;top:-8px;left:20px;background:var(--forest);padding:0 10px;color:var(--sage)}
+.field h3{font-size:clamp(26px,2.2vw,38px);margin:6px 0 14px}
+/* journey */
+.journey-pin{min-height:100vh;display:flex;align-items:center}
+.track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:60px}
+.track-line{position:absolute;left:42px;right:42px;top:42px;width:calc(100% - 84px);height:4px;overflow:visible}
+.track-line line{stroke:var(--moss);stroke-width:1.5;stroke-dasharray:1000;stroke-dashoffset:1000;vector-effect:non-scaling-stroke}
+.node{position:relative;padding-top:112px;opacity:.25;transition:opacity .6s}
+.node.on{opacity:1}
+.ring{position:absolute;top:0;left:0;width:84px;height:84px;border-radius:50%;border:1px solid var(--moss);display:flex;align-items:center;justify-content:center;font-size:38px;color:var(--moss);background:var(--paper);transition:background .5s,color .5s}
+.node.on .ring{background:var(--forest);color:var(--bone)}
+.node h3{font-size:clamp(34px,3.4vw,56px);font-weight:400;line-height:1;margin:10px 0 14px}
+.stage-legend{display:flex;justify-content:space-between;margin-top:70px;color:var(--smoke)!important;gap:20px;flex-wrap:wrap}
+/* bench */
+.bench{overflow:hidden}
+.bench-pin{height:100vh;display:flex;flex-direction:column;justify-content:center}
+.bench-head{padding-bottom:30px;padding-top:0}.bench-head .h2{margin-bottom:14px}.bench-head .mono:last-child{color:var(--sage)}
+.bench-track{display:flex;gap:28px;padding:0 var(--pad);width:max-content}
+.bcard{width:min(520px,82vw);border-top:1px solid var(--sage);padding:30px 0 0;flex:0 0 auto}
+.blogos{display:flex;gap:22px;align-items:center;height:56px;flex-wrap:wrap}.blogos img{filter:brightness(0) invert(1);opacity:.9}
+.logo-word{font-family:Int;font-weight:500;font-size:14px;letter-spacing:.26em}
+.bname{color:var(--sage);margin:16px 0 22px;line-height:1.6}
+.bcard h3{font-size:clamp(30px,2.6vw,44px);line-height:1.05;margin-bottom:18px}
+.lesson{font-size:clamp(22px,1.8vw,30px);line-height:1.25;color:var(--pale);margin-top:22px;padding-top:18px;border-top:1px solid var(--ld)}
+.bcard.last{width:min(760px,90vw)}.launch{display:grid;grid-template-columns:120px 1fr;gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--ld)}.launch .serif{font-size:28px}.launch .body{grid-column:2}
+.take{list-style:none}.take li{display:flex;gap:28px;align-items:baseline;padding:22px 0;border-top:1px solid var(--ld)}.take .num{font-size:clamp(50px,5vw,84px);font-weight:300;color:var(--sage);line-height:.8;min-width:60px}.take li .serif:last-child{font-size:clamp(24px,2.2vw,36px);line-height:1.2}
+/* approach */
+.astep{display:grid;grid-template-columns:130px 1fr;gap:30px;padding:34px 0;border-top:1px solid var(--ld)}
+.outline{font-size:110px;font-weight:300;line-height:.8;color:transparent;-webkit-text-stroke:1px var(--sage)}
+.astep h3{font-size:clamp(32px,3vw,50px);line-height:1;margin-bottom:14px}
+/* scope */
+.matrix{border-top:1px solid var(--ink)}
+.mrow{display:grid;grid-template-columns:70px 1fr repeat(5,minmax(60px,120px));align-items:center;padding:18px 0;border-bottom:1px solid var(--ll)}
+.mrow .serif{font-size:clamp(22px,2vw,34px)}.mrow i.smoke{font-size:.65em}
+.mrow .c{text-align:center}
+.dot{display:inline-block;width:18px;height:18px;border-radius:50%;border:1px solid rgba(9,10,9,.25);transform:scale(0)}.dot.on{background:var(--forest);border-color:var(--forest)}
+.legend{margin-top:22px;display:flex;align-items:center;gap:10px}.legend .dot{transform:none;width:13px;height:13px}
+/* section cover */
+.sec-cover{position:relative;height:100vh;height:100svh;overflow:hidden}
+.cover-clip{position:absolute;inset:0;clip-path:inset(0 0 100% 0)}
+.cover-num{position:absolute;left:calc(var(--pad) - 14px);top:8vh;font-weight:300;font-size:clamp(180px,30vw,460px);line-height:1;color:transparent;-webkit-text-stroke:1.2px rgba(213,221,209,.55)}
+.cover-txt{position:absolute;left:var(--pad);bottom:clamp(60px,12vh,130px);right:var(--pad)}
+.cover-txt .mono{color:var(--sage);margin-bottom:24px}
+.display2{font-family:Corm;font-weight:300;font-size:clamp(54px,8.4vw,150px);line-height:.95;letter-spacing:-.01em;overflow:hidden;padding-bottom:.08em}
+.tag{font-size:clamp(22px,2.4vw,40px);color:var(--pale);margin-top:20px}
+/* section file */
+.file-top{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(40px,6vw,110px);align-items:start;margin-bottom:clamp(60px,10vh,120px)}
+.file-top.rev{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.file-top.rev .brief{order:2}
+.brief{border:1px solid var(--ll);padding:38px 36px 34px;position:relative}
+.forest .brief,.ink .brief{border-color:var(--ld)}
+.blabel{position:absolute;top:-8px;left:22px;padding:0 10px;background:var(--paper)}
+.forest .blabel{background:var(--forest);color:var(--sage)}.ink .blabel{background:var(--ink);color:var(--sage)}
+.brief p{font-size:clamp(26px,2.6vw,46px);line-height:1.18}
+.approach-txt .body{margin-bottom:16px}
+.file-mid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,6vw,110px);align-items:start;margin-bottom:clamp(60px,10vh,120px)}
+.file-mid.rev{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.file-mid.rev .figure{order:2}
+.deliv{list-style:none}.deliv li{display:flex;gap:20px;padding:15px 0;border-top:1px solid var(--ll);font-family:Corm;font-size:clamp(21px,1.7vw,28px);line-height:1.15}
+.forest .deliv li,.ink .deliv li{border-color:var(--ld)}.deliv .mono{padding-top:6px;min-width:30px}
+.forest .deliv .mono,.ink .deliv .mono{color:var(--sage)}
+.impact{border-top:1px solid currentColor;padding-top:30px}
+.impact .serif{font-size:clamp(30px,3.6vw,66px);line-height:1.12;font-weight:300;max-width:1500px}
+.file-top.big{grid-template-columns:minmax(0,1fr)}.file-top.big .approach-txt{columns:2;column-gap:60px;max-width:1300px}.file-top.big .approach-txt p{break-inside:avoid}.file-top.big .approach-txt .label{column-span:all}
+.brief.big{border:0;padding:0}.brief.big .blabel{position:static;background:none;padding:0;display:block;margin-bottom:20px}
+.brief.big p{font-size:clamp(54px,7.4vw,140px);font-style:normal;font-weight:300;line-height:.95;letter-spacing:-.01em}
+.file-mid.wide{grid-template-columns:minmax(0,1fr)}.file-mid.wide .figure{order:0}.file-mid.wide .deliv{columns:2;column-gap:60px}.file-mid.wide .deliv li{break-inside:avoid}
+/* figures */
+.fig-chain .step{display:flex;gap:24px;align-items:center;border:1px solid var(--moss);padding:20px 26px;margin-bottom:22px;position:relative}
+.fig-chain .step:not(.last)::after{content:"";position:absolute;left:60px;bottom:-23px;width:1px;height:22px;background:var(--moss)}
+.fig-chain .serif{font-size:clamp(28px,2.6vw,42px)}.fig-chain .step.last{background:var(--forest);color:var(--bone)}.fig-chain .step.last .mono{color:var(--sage)}
+.fig-triad{width:100%;max-width:640px;color:var(--sage)}.paper .fig-triad{color:var(--moss)}
+.fig-triad .draw{stroke-dasharray:700;stroke-dashoffset:700}
+.fig-pillars{display:flex;gap:18px;align-items:flex-end;height:440px}
+.pillar{flex:1;height:var(--h);border:1px solid var(--moss);padding:22px;display:flex;flex-direction:column;justify-content:space-between;transform-origin:bottom}
+.pillar .serif{font-size:clamp(24px,2vw,34px);line-height:1.1}.pillar.p2{background:var(--forest);color:var(--bone)}.pillar.p2 .mono{color:var(--sage)}
+.fig-numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 36px}
+.num{border-top:1px solid var(--sage);padding-top:14px}.num .serif{display:block;font-weight:300;font-size:clamp(70px,7vw,130px);line-height:.85}.num:not(.big) .serif{font-size:clamp(50px,4.6vw,86px)}.num .mono{color:var(--sage);display:block;margin-top:12px}
+.fig-tree{text-align:center}.fig-tree .root{display:inline-block;background:var(--forest);color:var(--bone);padding:24px 54px;font-size:clamp(28px,2.6vw,42px)}.fig-tree .root .mono{display:block;color:var(--sage);margin-bottom:8px}
+.branches{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:46px;position:relative}
+.branches::before{content:"";position:absolute;left:50%;top:-46px;height:30px;width:1px;background:var(--moss)}
+.leaf{border:1px solid var(--moss);padding:22px 16px}.leaf .mono{display:block;margin-bottom:8px}.leaf .serif{font-size:clamp(24px,2vw,32px)}
+.fig-blueprint{overflow-x:auto}
+.bp-row{display:grid;grid-template-columns:140px repeat(4,minmax(150px,1fr));gap:10px;padding:10px 0;border-top:1px solid var(--ld)}
+.bp-row.vis{border-top:1px dashed var(--sage)}.bp-row.head{border-top:1px solid var(--sage)}.bp-row .mono{color:var(--sage)}
+.cell{font-family:Corm;font-size:20px;line-height:1.2;padding:10px 14px;border-left:2px solid var(--moss)}.cell.front{background:rgba(168,184,164,.1);border-left-color:var(--sage)}
+.note{margin-top:14px;opacity:.75;text-transform:none;letter-spacing:.06em;font-size:12px}
+.fig-phases{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding-top:10px}
+.fig-phases::before{content:"";position:absolute;left:0;right:0;top:20px;height:1px;background:rgba(236,231,220,.4)}
+.phase{position:relative;padding-top:50px}.phase .dot{position:absolute;top:10px;left:0;width:22px;height:22px;border-radius:50%;background:var(--bone);transform:none;border:0}.phase.then .dot{background:transparent;border:1px dashed var(--bone)}
+.phase .mono{display:block;color:var(--sage);margin-bottom:10px}.phase .serif{font-size:clamp(28px,2.6vw,44px);line-height:1.05}.phase.then .serif{font-size:clamp(20px,1.6vw,26px)}
+/* invest */
+.itable{border-top:1px solid var(--sage)}
+.irow{display:grid;grid-template-columns:80px 1fr 220px minmax(200px,320px);align-items:baseline;padding:20px 0;border-bottom:1px solid var(--ld)}
+.irow .serif{font-size:clamp(24px,2.2vw,36px)}.irow.head{padding:14px 0}.irow.head .mono{color:var(--sage)}
+.blank{border-bottom:1px solid rgba(236,231,220,.4);height:32px}.blank.strong{border-bottom:2px solid var(--sage)}
+.irow.total{border-bottom:0;padding-top:30px}
+/* finale */
+.finale{position:relative;height:100vh;height:100svh;overflow:hidden;display:flex;align-items:flex-end}
+.finale-inner{position:relative;padding:0 var(--pad) clamp(70px,12vh,140px)}
+.finale-inner>.mono:first-child{color:var(--sage);margin-bottom:30px}
+.finale .display{font-size:clamp(60px,9vw,170px)}
+.contact{margin:34px 0 18px;color:var(--pale)}.finale .serif{font-size:clamp(20px,1.6vw,26px)}
+.stamp{position:absolute;right:var(--pad);bottom:clamp(70px,12vh,140px);width:clamp(120px,12vw,200px);color:var(--sage);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+[data-reveal]{opacity:0;transform:translateY(40px)}
+/* responsive */
+@media (max-width:900px){
+ .file-top.big .approach-txt,.file-mid.wide .deliv{columns:1}
+ .split,.split.rev,.file-top,.file-top.rev,.file-mid,.file-mid.rev{grid-template-columns:minmax(0,1fr)}
+ .file-top.rev .brief,.file-mid.rev .figure{order:0}
+ .sticky-media{position:relative;top:0;height:60vh}
+ .cases,.fields{grid-template-columns:1fr}.cols2{columns:1}
+ .track{grid-template-columns:1fr 1fr;row-gap:60px}.track-line{display:none}
+ .mrow{grid-template-columns:40px 1fr repeat(5,32px)}.mrow.head .c{writing-mode:vertical-rl;font-size:9px}
+ .fig-numbers{grid-template-columns:1fr 1fr}.fig-phases{grid-template-columns:1fr 1fr}.fig-pillars{height:340px}
+ .irow{grid-template-columns:40px 1fr 110px}.irow .blank{grid-column:2/4}
+ .ui-sec{display:none}.scroll-cue,.stamp{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+ .grain,.stamp,.scroll-cue i{animation:none}
+ [data-reveal]{opacity:1;transform:none}.scrub .w>span{opacity:1}
+ .plate-clip,.cover-clip{clip-path:none!important}.dot{transform:none}
+ .track-line line{stroke-dashoffset:0}.node{opacity:1}.fig-triad .draw{stroke-dashoffset:0}
+}
+/* research grid */
+.intro-r{max-width:760px;margin:-10px 0 50px}
+.cogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1px;background:var(--ld);border:1px solid var(--ld)}
+.cocard{all:unset;box-sizing:border-box;cursor:pointer;background:var(--ink);padding:34px 30px 28px;min-height:280px;display:flex;flex-direction:column;gap:14px;position:relative;transition:background .4s}
+.cocard:hover,.cocard:focus-visible{background:#121a15}
+.cocard:focus-visible{outline:1px solid var(--sage);outline-offset:-6px}
+.co-logo{height:60px;display:flex;align-items:center}.co-logo img{filter:brightness(0) invert(1);opacity:.9;max-width:220px;object-fit:contain}
+.co-group{color:var(--sage);margin-top:auto}
+.co-model{font-size:clamp(24px,2vw,32px);line-height:1.1;color:var(--bone)}
+.co-open{color:var(--pale);opacity:.55;transition:opacity .3s,transform .3s}.cocard:hover .co-open{opacity:1;transform:translateX(6px)}
+/* modal */
+.comodal{position:fixed;inset:0;z-index:150;display:flex;align-items:center;justify-content:center;padding:clamp(10px,3vw,40px)}
+.comodal[hidden]{display:none}
+.cm-back{position:absolute;inset:0;background:rgba(5,7,6,.82);backdrop-filter:blur(6px)}
+.cm-panel{position:relative;width:min(1180px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--forest);border:1px solid var(--ld);color:var(--bone)}
+.cm-x{position:absolute;top:14px;right:14px;z-index:3;background:rgba(9,10,9,.75);color:var(--bone);border:1px solid var(--ld);padding:10px 14px;cursor:pointer}
+.cm-img{aspect-ratio:16/8;overflow:hidden;background:#000}.cm-img img{width:100%;height:100%;object-fit:cover;object-position:top}
+.cm-body{padding:clamp(24px,4vw,54px)}
+.cm-head{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:22px;flex-wrap:wrap}
+.cm-logo img{height:44px;filter:brightness(0) invert(1)}.cm-logo .logo-word{font-size:15px}
+#cm-name{font-size:clamp(38px,4vw,64px);font-weight:300;line-height:1}
+.cm-model{font-size:clamp(22px,2vw,30px);color:var(--sage);margin:8px 0 34px}
+.cm-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px)}
+.cm-facts{list-style:none}.cm-facts li{padding:13px 0;border-top:1px solid var(--ld);font-size:16.5px;line-height:1.6;color:#cfcabd}
+.cm-lesson{font-size:clamp(22px,2vw,30px);line-height:1.25;color:var(--pale)}
+.cm-src{margin-top:34px;color:var(--sage)}.cm-src a{color:var(--bone);border-bottom:1px solid var(--sage);padding-bottom:2px}.cm-src span{opacity:.7;margin-left:16px;text-transform:none;letter-spacing:.04em}
+/* lessons */
+.take .src{display:block;color:var(--sage);margin-top:10px;font-size:11px}
+.launches .launch{display:grid;grid-template-columns:120px 1fr;gap:6px 20px;padding:16px 0;border-top:1px solid var(--ld)}.launches .launch .serif{font-size:28px}.launches .launch .body{grid-column:2}
+@media (max-width:900px){.cm-cols{grid-template-columns:minmax(0,1fr)}.cocard{min-height:220px}}
+.cocard.more{background:var(--forest);justify-content:flex-end}.cocard.more:hover{background:#15251c}.cocard.more .co-model{font-style:italic;color:var(--pale)}
+.take li>span:last-child .serif{display:block;font-size:clamp(24px,2.2vw,36px);line-height:1.2}
+.cm-img{aspect-ratio:16/7}
+</style></head>
+<body class="loading">
+<div class="grain"></div>
+<main id="main">
+<div id="loader"><div class="ld-inner"><div class="mono ld-line"><span id="ld-type"></span><span class="caret">_</span></div>
+<div class="ld-bars"><i></i><i></i><i></i></div><div class="mono ld-count"><span id="ld-n">00</span>%</div></div></div>
+
+<header class="ui"><a class="mono" href="#top">File EC/26-11</a><span class="mono ui-sec" id="ui-sec">Cover</span><span class="mono">Confidential · <span id="ui-pct">0</span>%</span></header>
+<div class="progress"><i id="prog"></i></div>
+
+<section id="top" class="hero" data-sec="Cover">
+  <video class="media hero-v" src="assets/video/hero.mp4" poster="assets/img/poster-hero.jpg" muted loop playsinline preload="metadata" data-autoplay autoplay></video>
+  <div class="shade"></div>
+  <div class="hero-inner">
+    <p class="mono kicker">A brand creation proposal · Prepared for <span class="redact">the founding team</span></p>
+    <h1 class="display"><span class="line"><span class="wd"><span class="c">E</span><span class="c">x</span><span class="c">e</span><span class="c">c</span><span class="c">u</span><span class="c">t</span><span class="c">i</span><span class="c">v</span><span class="c">e</span></span></span><span class="line it sage"><span class="wd"><span class="c">C</span><span class="c">o</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">e</span><span class="c">r</span><span class="c">g</span><span class="c">e</span></span></span></h1>
+    <p class="serif lead">An office for problems of scale. A brand that has to be trusted before it is seen.</p>
+    <dl class="meta mono"><div><dt>Prepared by</dt><dd>[Agency name]</dd></div><div><dt>Date</dt><dd>November 2026</dd></div><div><dt>Classification</dt><dd>Confidential</dd></div><div><dt>File</dt><dd>EC/26-11</dd></div></dl>
+  </div>
+  <div class="scroll-cue mono">Scroll to open the file <i></i></div>
+</section>
+
+<section class="intro paper" data-sec="01 — Introduction">
+  <div class="wrap">
+    <p class="mono label">01 — Introduction</p>
+    <p class="statement scrub"><span class="w"><span>Most</span></span> <span class="w"><span>business</span></span> <span class="w"><span>problems</span></span> <span class="w"><span>have</span></span> <span class="w"><span>a</span></span> <span class="w"><span>desk,</span></span> <span class="w"><span>a</span></span> <span class="w"><span>department</span></span> <span class="w"><span>or</span></span> <span class="w"><span>a</span></span> <span class="w"><span>form</span></span> <span class="w"><span>that</span></span> <span class="w"><span>deals</span></span> <span class="w"><span>with</span></span> <span class="w"><span>them.</span></span></p>
+    <p class="turn it"><span class="w"><span>Some</span></span> <span class="w"><span>do</span></span> <span class="w"><span>not.</span></span></p>
+    <div class="cases"><div class="case" data-reveal><span class="mono">Case 01</span><p class="serif"><b>A shipment</b> has to cross a border this week.</p></div><div class="case" data-reveal><span class="mono">Case 02</span><p class="serif"><b>An aircraft</b> has to take off while the airspace is closed.</p></div><div class="case" data-reveal><span class="mono">Case 03</span><p class="serif"><b>A permit or a guarantee</b> is stuck in a queue that will take a month to clear.</p></div></div>
+    <div class="cols2 body"><p data-reveal>The Executive Concierge is built for those situations. Senior leaders bring a problem of scale to one office, and the office takes it until it is resolved.</p><p data-reveal>Clients will judge a service like this on whether they can trust it with something that matters. Our job is to make that trust visible and repeatable: in the name and the identity, in how the team speaks and behaves, and in how every request is handled from the first meeting to the last follow-up.</p><p data-reveal>The pages that follow describe how we would build the brand and what each part of the work will do for the Concierge.</p></div>
+  </div>
+</section>
+
+<section class="plate" data-sec="Plate I">
+  <div class="plate-clip"><video class="media" src="assets/video/clouds.mp4" poster="assets/img/poster-clouds.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div>
+  <p class="mono plate-cap">Plate I — In transit</p>
+</section>
+
+<section class="understanding forest" data-sec="02 — Our understanding">
+  <div class="wrap split">
+    <div class="sticky-media"><img class="media parallax" src="assets/img/window.jpg" alt="Executive at a window" loading="lazy"></div>
+    <div>
+      <p class="mono label">02 — Our understanding</p>
+      <h2 class="h2">Profile of the <i class="sage">service</i></h2>
+      <p class="mono status">Status: brief received · Reviewed by: [Agency name]</p>
+      <div class="fields"><div class="field" data-reveal><span class="mono flabel">Field 01 · Subject</span><h3 class="serif">What the Concierge is</h3><p class="body">An independent business-to-business service office. Senior executives meet the Concierge team and file a request. The team reviews it at a senior level and resolves it through its own reach and a network of trusted partners.</p></div><div class="field" data-reveal><span class="mono flabel">Field 02 · Client</span><h3 class="serif">Who it serves</h3><p class="body">Owners, CEOs and senior managers of companies that depend on moving goods, money and people, and on getting permission to do so. They work in industry, trade, logistics, energy, aviation and construction.</p></div><div class="field" data-reveal><span class="mono flabel">Field 03 · Values</span><h3 class="serif">What they value</h3><p class="body">They want discretion and speed, one person who is accountable, and a result rather than a referral to someone else.</p></div><div class="field" data-reveal><span class="mono flabel">Field 04 · Implication</span><h3 class="serif">What this means for the brand</h3><p class="body">The brand has to feel like an institution you would hand your most sensitive problem to. That points to something quiet, exact and senior, with no decoration for its own sake.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="journey paper" data-sec="How a request travels">
+  <div class="journey-pin">
+    <div class="wrap">
+      <p class="mono label">Infographic — The request lifecycle</p>
+      <h2 class="h2">How a request <i class="moss">travels</i></h2>
+      <div class="track"><svg class="track-line" viewBox="0 0 1000 4" preserveAspectRatio="none"><line x1="0" y1="2" x2="1000" y2="2"/></svg>
+      <div class="node" data-i="0"><span class="ring serif">1</span><span class="mono">Stage 01</span><h3 class="serif">Receive</h3><p class="body">A senior executive meets the team and files the request.</p></div><div class="node" data-i="1"><span class="ring serif">2</span><span class="mono">Stage 02</span><h3 class="serif">Review</h3><p class="body">The request is assessed at a senior level.</p></div><div class="node" data-i="2"><span class="ring serif">3</span><span class="mono">Stage 03</span><h3 class="serif">Resolve</h3><p class="body">The Concierge acts through its own reach and trusted partners.</p></div><div class="node" data-i="3"><span class="ring serif">4</span><span class="mono">Stage 04</span><h3 class="serif">Close</h3><p class="body">The client receives a final report, and the file is closed.</p></div></div>
+      <div class="stage-legend mono"><span>Front stage → seen by the client</span><span>Back stage → handled by the Concierge and its partners</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="plate still" data-sec="Plate II">
+  <div class="plate-clip"><img class="media zoom" src="assets/img/passport.jpg" alt="" loading="lazy"></div>
+  <p class="mono plate-cap">Plate II — Trust, carried quietly</p>
+</section>
+
+<section class="research ink" data-sec="03 — Research">
+  <div class="wrap">
+    <p class="mono label">03 — International benchmarks</p>
+    <h2 class="h2">Who does <i class="sage">this</i> well</h2>
+    <p class="body intro-r">Seven companies that already work at this level: concierge for banks, critical services in unstable times, and business concierge in the region. Open any of them for what they do and how they built their brand.</p>
+    <div class="cogrid"><button class="cocard" data-co="ten" data-reveal><span class="co-logo"><img src="assets/logos/ten.png" style="height:40px" alt="Ten Lifestyle Group"></span><span class="mono co-group">Concierge for banks</span><span class="serif co-model">White-label concierge for banks</span><span class="mono co-open">Open file +</span></button><button class="cocard" data-co="quint" data-reveal><span class="co-logo"><img src="assets/logos/quint.svg" style="height:46px" alt="Quintessentially"></span><span class="mono co-group">Concierge for banks</span><span class="serif co-model">Corporate membership</span><span class="mono co-open">Open file +</span></button><button class="cocard" data-co="crisis24" data-reveal><span class="co-logo"><img src="assets/logos/crisis24.svg" style="height:46px" alt="Crisis24"></span><span class="mono co-group">Critical services</span><span class="serif co-model">Crisis and risk management</span><span class="mono co-open">Open file +</span></button><button class="cocard" data-co="isos" data-reveal><span class="co-logo"><img src="assets/logos/isos.png" style="height:40px" alt="International SOS"></span><span class="mono co-group">Critical services</span><span class="serif co-model">Health and security risk services</span><span class="mono co-open">Open file +</span></button><button class="cocard" data-co="air" data-reveal><span class="co-logo"><span class="logo-word">AIR PARTNER</span></span><span class="mono co-group">Critical services</span><span class="serif co-model">Aviation in difficult conditions</span><span class="mono co-open">Open file +</span></button><button class="cocard" data-co="nbk" data-reveal><span class="co-logo"><img src="assets/logos/nbk.svg" style="height:44px" alt="National Bank of Kuwait"></span><span class="mono co-group">Business concierge in the region</span><span class="serif co-model">Business Concierge</span><span class="mono co-open">Open file +</span></button><button class="cocard" data-co="cbq" data-reveal><span class="co-logo"><img src="assets/logos/cbq.svg" style="height:44px" alt="Commercial Bank of Qatar"></span><span class="mono co-group">Business concierge in the region</span><span class="serif co-model">Trade specialists on call</span><span class="mono co-open">Open file +</span></button><a class="cocard more" href="#lessons" data-reveal><span class="mono co-group">Next</span><span class="serif co-model">What we take from these seven</span><span class="mono co-open">Read the lessons ↓</span></a></div>
+  </div>
+</section>
+<div class="comodal" id="comodal" hidden><div class="cm-back" data-close></div>
+  <article class="cm-panel" role="dialog" aria-modal="true" aria-labelledby="cm-name">
+    <button class="cm-x mono" data-close aria-label="Close">Close ×</button>
+    <div class="cm-img"><img id="cm-img" alt=""></div>
+    <div class="cm-body">
+      <div class="cm-head"><div class="cm-logo" id="cm-logo"></div><p class="mono sage" id="cm-group"></p></div>
+      <h3 class="serif" id="cm-name"></h3><p class="serif it cm-model" id="cm-model"></p>
+      <div class="cm-cols"><div><p class="mono label">What they do</p><ul class="cm-facts" id="cm-facts"></ul></div>
+      <div><p class="mono label">Their brand story</p><p class="body" id="cm-launch"></p><p class="mono label" style="margin-top:26px">What we take</p><p class="serif it cm-lesson" id="cm-lesson"></p></div></div>
+      <p class="mono cm-src"><a id="cm-link" target="_blank" rel="noopener">Visit their site ↗</a> <span id="cm-note"></span></p>
+    </div>
+  </article>
+</div>
+
+<section class="lessons forest" id="lessons" data-sec="What we take">
+  <div class="wrap split rev">
+    <div><p class="mono label">What we take from this</p><h2 class="h2">Lessons <i class="sage">for us</i></h2>
+      <ol class="take"><li data-reveal><span class="serif num">1</span><span><span class="serif">Concierge has become one of the main reasons the best clients stay.</span><span class="mono src">From · Ten</span></span></li><li data-reveal><span class="serif num">2</span><span><span class="serif">One brand has to own the whole experience, whoever’s name is on it.</span><span class="mono src">From · Quintessentially</span></span></li><li data-reveal><span class="serif num">3</span><span><span class="serif">What these clients pay for is a plan prepared in advance.</span><span class="mono src">From · Crisis24 · International SOS · Air Partner</span></span></li><li data-reveal><span class="serif num">4</span><span><span class="serif">The most valued service takes bureaucracy off the client’s desk.</span><span class="mono src">From · NBK · Commercial Bank of Qatar</span></span></li><li data-reveal><span class="serif num">5</span><span><span class="serif">Discretion has to show in the design choices themselves.</span><span class="mono src">From · The Argyll Club</span></span></li><li data-reveal><span class="serif num">6</span><span><span class="serif">A single symbol and a single promise, applied consistently, do more than a large toolkit.</span><span class="mono src">From · The Argyll Club · Crisis24</span></span></li><li data-reveal><span class="serif num">7</span><span><span class="serif">Clients experience the brand through the service, so the design work has to reach the process.</span><span class="mono src">From · All seven</span></span></li><li data-reveal><span class="serif num">8</span><span><span class="serif">A phased launch works best: the team first, then selected clients, then the market.</span><span class="mono src">From · GeoBlue · International SOS</span></span></li><li data-reveal><span class="serif num">9</span><span><span class="serif">Clients need to know exactly what they can ask for.</span><span class="mono src">From · NBK · Commercial Bank of Qatar</span></span></li></ol>
+      <p class="mono label" style="margin-top:70px">How they launched</p>
+      <div class="launches"><div class="launch" data-reveal><span class="mono sage">Repositioned</span><span class="serif">The Argyll Club</span><p class="body">Rebuilt its name and identity around one position, “Famously Discreet”: a key as its symbol, classical typography, restrained photography.</p></div><div class="launch" data-reveal><span class="mono sage">2014</span><span class="serif">International SOS</span><p class="body">Refreshed its brand and rolled it out across 89 countries, keeping the promise its clients already relied on.</p></div><div class="launch" data-reveal><span class="mono sage">2024</span><span class="serif">Crisis24</span><p class="body">Gathered its most exclusive services into a single named division, so its top clients deal with one door.</p></div><div class="launch" data-reveal><span class="mono sage">Phased</span><span class="serif">GeoBlue</span><p class="body">Relaunched as Blue Cross Blue Shield Global Solutions in phases, starting online and retiring the old name over two years.</p></div></div></div>
+    <div class="media-frame tall"><video class="media" src="assets/video/heli.mp4" poster="assets/img/poster-heli.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div>
+  </div>
+</section>
+
+<section class="approach ink" data-sec="04 — Approach">
+  <div class="wrap split">
+    <div class="sticky-media"><video class="media" src="assets/video/tea.mp4" poster="assets/img/poster-tea.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div>
+    <div><p class="mono label">04 — Our approach</p><h2 class="h2">Four steps, <i class="sage">one idea</i></h2>
+      <div class="astep" data-reveal><span class="serif outline">01</span><div><h3 class="serif">Define</h3><p class="body">Design starts after we have written the organisational definition of the Concierge: its purpose, its promise, its values and the client it serves. From that definition we develop one central concept, and every later decision is checked against it.</p></div></div><div class="astep" data-reveal><span class="serif outline">02</span><div><h3 class="serif">Express</h3><p class="body">The concept is turned into a visual and verbal identity, and then into the way the brand appears in the office, in its tone of voice and in the behaviour of its people.</p></div></div><div class="astep" data-reveal><span class="serif outline">03</span><div><h3 class="serif">Design the service</h3><p class="body">We work out how each request is received, reviewed, resolved and closed, and what the client experiences at each of those steps.</p></div></div><div class="astep" data-reveal><span class="serif outline">04</span><div><h3 class="serif">Deliver</h3><p class="body">Clients reach the service through a membership card, an application and a website. With those in place, we launch.</p></div></div></div>
+  </div>
+</section>
+
+<section class="scope paper" data-sec="05 — Scope">
+  <div class="wrap"><p class="mono label">05 — Scope</p><h2 class="h2">The work, <i class="moss">on one page</i></h2>
+  <div class="matrix"><div class="mrow head"><span class="mono">No.</span><span class="mono">Section</span><span class="mono c">Strategy</span><span class="mono c">Identity</span><span class="mono c">Digital</span><span class="mono c">Behaviour</span><span class="mono c">Process</span></div>
+  <div class="mrow"><span class="serif moss">01</span><span class="serif">Corporate Identity Guide <i class="smoke">— The face of the institution</i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot"></i></span><span class="c"><i class="dot"></i></span></div><div class="mrow"><span class="serif moss">02</span><span class="serif">Brand Identity Guide <i class="smoke">— The brand in space, voice and presence</i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot"></i></span></div><div class="mrow"><span class="serif moss">03</span><span class="serif">Branded Website <i class="smoke">— Open at all hours</i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot"></i></span><span class="c"><i class="dot on"></i></span></div><div class="mrow"><span class="serif moss">04</span><span class="serif">Branded Social Media <i class="smoke">— A considered public presence</i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot"></i></span><span class="c"><i class="dot"></i></span></div><div class="mrow"><span class="serif moss">05</span><span class="serif">Brand Book &amp; Playbooks <i class="smoke">— The brand in daily use</i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span></div><div class="mrow"><span class="serif moss">06</span><span class="serif">Service &amp; Brand Alignment <i class="smoke">— Where the promise becomes a process</i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot"></i></span><span class="c"><i class="dot"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span></div><div class="mrow"><span class="serif moss">07</span><span class="serif">Opening Launch Plan <i class="smoke">— The first impression</i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot on"></i></span><span class="c"><i class="dot"></i></span></div>
+  <p class="mono legend"><i class="dot on"></i> Core to the section &nbsp;&nbsp; <i class="dot"></i> Not part of it</p></div></div>
+</section>
+
+<section class="sec-cover" id="s1" data-sec="01 — Corporate Identity Guide">
+  <div class="cover-clip"><video class="media" src="assets/video/signing.mp4" poster="assets/img/poster-signing.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><div class="shade"></div>
+  <div class="cover-num serif">01</div>
+  <div class="cover-txt"><p class="mono">Section 01 of 07</p><h2 class="display2"><span class="wd"><span class="c">C</span><span class="c">o</span><span class="c">r</span><span class="c">p</span><span class="c">o</span><span class="c">r</span><span class="c">a</span><span class="c">t</span><span class="c">e</span></span> <span class="wd"><span class="c">I</span><span class="c">d</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">i</span><span class="c">t</span><span class="c">y</span></span> <span class="wd"><span class="c">G</span><span class="c">u</span><span class="c">i</span><span class="c">d</span><span class="c">e</span></span></h2><p class="serif it tag">The face of the institution</p></div>
+</section>
+<section class="sec-file paper" data-sec="01 — Corporate Identity Guide">
+  <div class="wrap">
+    <div class="file-top ">
+      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A complete corporate visual identity: the logo and everything that carries it.</p></div>
+      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>The logo comes late in this process. First we agree on who the Concierge is, what it promises and to whom, and we turn that into a single concept.</p><p class="body" data-reveal>The identity grows from the concept, so the mark, the typography and the detail on a membership card all say the same thing. We then document the system precisely enough that a printer, an architect or a new designer can apply it without asking us.</p></div>
+    </div>
+    <div class="file-mid ">
+      <div class="figure"><p class="mono label">Fig. 01</p><div class='fig-chain'><div class='step' data-reveal><span class='mono'>Step 01</span><span class='serif'>Definition</span></div><div class='step' data-reveal><span class='mono'>Step 02</span><span class='serif'>Concept</span></div><div class='step' data-reveal><span class='mono'>Step 03</span><span class='serif'>Identity</span></div><div class='step last' data-reveal><span class='mono'>Step 04</span><span class='serif'>Guidelines</span></div></div></div>
+      <div class="deliv-wrap"><p class="mono label">Deliverables on file</p><ol class='deliv'><li><span class='mono'>01</span><span>Organisational definition and brand concept</span></li><li><span class='mono'>02</span><span>Name system and logo suite, in Persian and English</span></li><li><span class='mono'>03</span><span>Colour, typography and graphic language</span></li><li><span class='mono'>04</span><span>Photography and imagery direction</span></li><li><span class='mono'>05</span><span>Stationery and membership card</span></li><li><span class='mono'>06</span><span>Digital templates</span></li><li><span class='mono'>07</span><span>Corporate Identity Guidelines</span></li></ol></div>
+    </div>
+    <div class="impact"><p class="mono label">The impact</p><p class="serif scrub"><span class="w"><span>Clients</span></span> <span class="w"><span>recognise</span></span> <span class="w"><span>the</span></span> <span class="w"><span>Concierge</span></span> <span class="w"><span>as</span></span> <span class="w"><span>a</span></span> <span class="w"><span>senior</span></span> <span class="w"><span>institution</span></span> <span class="w"><span>from</span></span> <span class="w"><span>the</span></span> <span class="w"><span>first</span></span> <span class="w"><span>document</span></span> <span class="w"><span>they</span></span> <span class="w"><span>receive,</span></span> <span class="w"><span>and</span></span> <span class="w"><span>every</span></span> <span class="w"><span>document</span></span> <span class="w"><span>after</span></span> <span class="w"><span>it</span></span> <span class="w"><span>carries</span></span> <span class="w"><span>the</span></span> <span class="w"><span>same</span></span> <span class="w"><span>authority.</span></span> <span class="w"><span>Clear</span></span> <span class="w"><span>rules</span></span> <span class="w"><span>keep</span></span> <span class="w"><span>the</span></span> <span class="w"><span>identity</span></span> <span class="w"><span>intact</span></span> <span class="w"><span>as</span></span> <span class="w"><span>the</span></span> <span class="w"><span>team</span></span> <span class="w"><span>and</span></span> <span class="w"><span>the</span></span> <span class="w"><span>service</span></span> <span class="w"><span>grow.</span></span></p></div>
+  </div>
+</section>
+<section class="sec-cover" id="s2" data-sec="02 — Brand Identity Guide">
+  <div class="cover-clip"><video class="media" src="assets/video/orchid.mp4" poster="assets/img/poster-orchid.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><div class="shade"></div>
+  <div class="cover-num serif">02</div>
+  <div class="cover-txt"><p class="mono">Section 02 of 07</p><h2 class="display2"><span class="wd"><span class="c">B</span><span class="c">r</span><span class="c">a</span><span class="c">n</span><span class="c">d</span></span> <span class="wd"><span class="c">I</span><span class="c">d</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">i</span><span class="c">t</span><span class="c">y</span></span> <span class="wd"><span class="c">G</span><span class="c">u</span><span class="c">i</span><span class="c">d</span><span class="c">e</span></span></h2><p class="serif it tag">The brand in space, voice and presence</p></div>
+</section>
+<section class="sec-file forest" data-sec="02 — Brand Identity Guide">
+  <div class="wrap">
+    <div class="file-top rev">
+      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A framework that translates the identity into architecture and into the way the brand communicates.</p></div>
+      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Most clients will form their view of the Concierge in its office, before they read anything it has written. We translate the concept into the physical space: materials, light, proportion, and the route a client takes from the entrance to the meeting table.</p><p class="body" data-reveal>Alongside that we define the voice, meaning how the Concierge speaks, writes and listens. Architects, staff and partners then work from one shared framework.</p></div>
+    </div>
+    <div class="file-mid rev">
+      <div class="figure"><p class="mono label">Fig. 02</p><svg class='fig-triad' viewBox='0 0 520 330'><g fill='none' stroke='currentColor' stroke-width='1.2'>
+<circle class='draw' cx='190' cy='130' r='105'/><circle class='draw' cx='330' cy='130' r='105'/><circle class='draw' cx='260' cy='215' r='105'/></g>
+<g font-family='Corm' font-size='32' fill='currentColor' text-anchor='middle'><text x='145' y='110'>Space</text><text x='375' y='110'>Voice</text><text x='260' y='285'>Presence</text></g>
+<text x='260' y='162' text-anchor='middle' font-family='Mono' font-size='11' letter-spacing='2' fill='currentColor'>ONE BRAND</text></svg></div>
+      <div class="deliv-wrap"><p class="mono label">Deliverables on file</p><ol class='deliv'><li><span class='mono'>01</span><span>Brand platform and personality</span></li><li><span class='mono'>02</span><span>Tone of voice, in Persian and English</span></li><li><span class='mono'>03</span><span>Identity in architecture and interior</span></li><li><span class='mono'>04</span><span>Signage and wayfinding</span></li><li><span class='mono'>05</span><span>Staff presence and dress guidelines</span></li><li><span class='mono'>06</span><span>Communication principles</span></li><li><span class='mono'>07</span><span>Brand-in-space manual</span></li></ol></div>
+    </div>
+    <div class="impact"><p class="mono label">The impact</p><p class="serif scrub"><span class="w"><span>A</span></span> <span class="w"><span>client</span></span> <span class="w"><span>senses</span></span> <span class="w"><span>discretion</span></span> <span class="w"><span>and</span></span> <span class="w"><span>seniority</span></span> <span class="w"><span>on</span></span> <span class="w"><span>arrival.</span></span> <span class="w"><span>The</span></span> <span class="w"><span>architect,</span></span> <span class="w"><span>the</span></span> <span class="w"><span>staff</span></span> <span class="w"><span>and</span></span> <span class="w"><span>every</span></span> <span class="w"><span>partner</span></span> <span class="w"><span>work</span></span> <span class="w"><span>to</span></span> <span class="w"><span>the</span></span> <span class="w"><span>same</span></span> <span class="w"><span>standard,</span></span> <span class="w"><span>and</span></span> <span class="w"><span>the</span></span> <span class="w"><span>office</span></span> <span class="w"><span>becomes</span></span> <span class="w"><span>the</span></span> <span class="w"><span>most</span></span> <span class="w"><span>convincing</span></span> <span class="w"><span>evidence</span></span> <span class="w"><span>of</span></span> <span class="w"><span>what</span></span> <span class="w"><span>the</span></span> <span class="w"><span>brand</span></span> <span class="w"><span>promises.</span></span></p></div>
+  </div>
+</section><section class="plate" data-sec="Plate III"><div class="plate-clip"><video class="media" src="assets/video/umbrella.mp4" poster="assets/img/poster-umbrella.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><p class="mono plate-cap">Plate III — Arrival</p></section>
+<section class="sec-cover" id="s3" data-sec="03 — Branded Website">
+  <div class="cover-clip"><video class="media" src="assets/video/window.mp4" poster="assets/img/poster-window.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><div class="shade"></div>
+  <div class="cover-num serif">03</div>
+  <div class="cover-txt"><p class="mono">Section 03 of 07</p><h2 class="display2"><span class="wd"><span class="c">B</span><span class="c">r</span><span class="c">a</span><span class="c">n</span><span class="c">d</span><span class="c">e</span><span class="c">d</span></span> <span class="wd"><span class="c">W</span><span class="c">e</span><span class="c">b</span><span class="c">s</span><span class="c">i</span><span class="c">t</span><span class="c">e</span></span></h2><p class="serif it tag">Open at all hours</p></div>
+</section>
+<section class="sec-file paper" data-sec="03 — Branded Website">
+  <div class="wrap">
+    <div class="file-top  big">
+      <div class="brief big" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A website that carries the brand.</p></div>
+      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>A senior visitor decides within seconds whether a site is credible. Ours has to win that judgement, explain the offer plainly and make the first request easy.</p><p class="body" data-reveal>We design the visitor&#x27;s journey before the pages, write the content in the brand&#x27;s own voice, and build a site that reads as calmly on a phone as on a large screen.</p></div>
+    </div>
+    <div class="file-mid ">
+      <div class="figure"><p class="mono label">Fig. 03</p><div class='fig-pillars'><div class='pillar p0' style='--h:40%'><span class='mono'>01</span><span class='serif'>Earn trust in seconds</span></div><div class='pillar p1' style='--h:70%'><span class='mono'>02</span><span class='serif'>Explain the offer plainly</span></div><div class='pillar p2' style='--h:100%'><span class='mono'>03</span><span class='serif'>Make the first request easy</span></div></div></div>
+      <div class="deliv-wrap"><p class="mono label">Deliverables on file</p><ol class='deliv'><li><span class='mono'>01</span><span>Website strategy and structure</span></li><li><span class='mono'>02</span><span>Content in Persian and English</span></li><li><span class='mono'>03</span><span>UX and UI design for all devices</span></li><li><span class='mono'>04</span><span>Secure request and contact flow</span></li><li><span class='mono'>05</span><span>Development, testing and launch</span></li><li><span class='mono'>06</span><span>Handover and training</span></li></ol></div>
+    </div>
+    <div class="impact"><p class="mono label">The impact</p><p class="serif scrub"><span class="w"><span>Prospective</span></span> <span class="w"><span>clients</span></span> <span class="w"><span>understand</span></span> <span class="w"><span>the</span></span> <span class="w"><span>offer</span></span> <span class="w"><span>in</span></span> <span class="w"><span>a</span></span> <span class="w"><span>few</span></span> <span class="w"><span>minutes.</span></span> <span class="w"><span>Requests</span></span> <span class="w"><span>arrive</span></span> <span class="w"><span>complete,</span></span> <span class="w"><span>which</span></span> <span class="w"><span>shortens</span></span> <span class="w"><span>the</span></span> <span class="w"><span>time</span></span> <span class="w"><span>to</span></span> <span class="w"><span>a</span></span> <span class="w"><span>response,</span></span> <span class="w"><span>and</span></span> <span class="w"><span>the</span></span> <span class="w"><span>Concierge</span></span> <span class="w"><span>looks</span></span> <span class="w"><span>as</span></span> <span class="w"><span>credible</span></span> <span class="w"><span>online</span></span> <span class="w"><span>as</span></span> <span class="w"><span>it</span></span> <span class="w"><span>does</span></span> <span class="w"><span>in</span></span> <span class="w"><span>person.</span></span></p></div>
+  </div>
+</section>
+<section class="sec-cover" id="s4" data-sec="04 — Branded Social Media">
+  <div class="cover-clip"><video class="media" src="assets/video/marble.mp4" poster="assets/img/poster-marble.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><div class="shade"></div>
+  <div class="cover-num serif">04</div>
+  <div class="cover-txt"><p class="mono">Section 04 of 07</p><h2 class="display2"><span class="wd"><span class="c">B</span><span class="c">r</span><span class="c">a</span><span class="c">n</span><span class="c">d</span><span class="c">e</span><span class="c">d</span></span> <span class="wd"><span class="c">S</span><span class="c">o</span><span class="c">c</span><span class="c">i</span><span class="c">a</span><span class="c">l</span></span> <span class="wd"><span class="c">M</span><span class="c">e</span><span class="c">d</span><span class="c">i</span><span class="c">a</span></span></h2><p class="serif it tag">A considered public presence</p></div>
+</section>
+<section class="sec-file ink" data-sec="04 — Branded Social Media">
+  <div class="wrap">
+    <div class="file-top rev">
+      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A planned programme of videos, photo posts and content for Instagram.</p></div>
+      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Senior decision-makers ignore busy feeds. We plan a smaller number of posts, each with a clear purpose, built around a few content pillars and produced to the same visual standard as the identity.</p><p class="body" data-reveal>The calendar is set in advance to support the launch and carry the brand through the months after it.</p></div>
+    </div>
+    <div class="file-mid rev">
+      <div class="figure"><p class="mono label">Fig. 04</p><div class='fig-numbers'><div class='num big'><span class='serif count' data-to='12'>12</span><span class='mono'>photo posts / month</span></div><div class='num big'><span class='serif count' data-to='4'>04</span><span class='mono'>videos / month</span></div><div class='num big'><span class='serif count' data-to='8'>08</span><span class='mono'>story sets / month</span></div><div class='num'><span class='serif count' data-to='3'>03</span><span class='mono'>months planned</span></div><div class='num'><span class='serif count' data-to='1'>01</span><span class='mono'>brand film</span></div></div></div>
+      <div class="deliv-wrap"><p class="mono label">Deliverables on file</p><ol class='deliv'><li><span class='mono'>01</span><span>Social media strategy and content pillars</span></li><li><span class='mono'>02</span><span>Profile design and visual templates</span></li><li><span class='mono'>03</span><span>A 3-month content plan from launch</span></li><li><span class='mono'>04</span><span>Each month: 12 photo posts, 4 videos, 8 story sets</span></li><li><span class='mono'>05</span><span>One brand film for the launch</span></li><li><span class='mono'>06</span><span>Captions in Persian and English</span></li></ol></div>
+    </div>
+    <div class="impact"><p class="mono label">The impact</p><p class="serif scrub"><span class="w"><span>The</span></span> <span class="w"><span>market</span></span> <span class="w"><span>gets</span></span> <span class="w"><span>to</span></span> <span class="w"><span>know</span></span> <span class="w"><span>the</span></span> <span class="w"><span>Concierge</span></span> <span class="w"><span>through</span></span> <span class="w"><span>content</span></span> <span class="w"><span>the</span></span> <span class="w"><span>Concierge</span></span> <span class="w"><span>controls.</span></span> <span class="w"><span>Each</span></span> <span class="w"><span>post</span></span> <span class="w"><span>repeats</span></span> <span class="w"><span>the</span></span> <span class="w"><span>same</span></span> <span class="w"><span>core</span></span> <span class="w"><span>message,</span></span> <span class="w"><span>so</span></span> <span class="w"><span>by</span></span> <span class="w"><span>the</span></span> <span class="w"><span>first</span></span> <span class="w"><span>meeting</span></span> <span class="w"><span>a</span></span> <span class="w"><span>prospective</span></span> <span class="w"><span>client</span></span> <span class="w"><span>already</span></span> <span class="w"><span>has</span></span> <span class="w"><span>a</span></span> <span class="w"><span>sense</span></span> <span class="w"><span>of</span></span> <span class="w"><span>who</span></span> <span class="w"><span>they</span></span> <span class="w"><span>are</span></span> <span class="w"><span>dealing</span></span> <span class="w"><span>with.</span></span></p></div>
+  </div>
+</section><section class="plate" data-sec="Plate IV"><div class="plate-clip"><video class="media" src="assets/video/cardoor.mp4" poster="assets/img/poster-cardoor.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><p class="mono plate-cap">Plate IV — The door is opened for you</p></section>
+<section class="sec-cover" id="s5" data-sec="05 — Brand Book &amp; Playbooks">
+  <div class="cover-clip"><video class="media" src="assets/video/key.mp4" poster="assets/img/poster-key.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><div class="shade"></div>
+  <div class="cover-num serif">05</div>
+  <div class="cover-txt"><p class="mono">Section 05 of 07</p><h2 class="display2"><span class="wd"><span class="c">B</span><span class="c">r</span><span class="c">a</span><span class="c">n</span><span class="c">d</span></span> <span class="wd"><span class="c">B</span><span class="c">o</span><span class="c">o</span><span class="c">k</span></span> <span class="wd"><span class="c">&amp;</span></span> <span class="wd"><span class="c">P</span><span class="c">l</span><span class="c">a</span><span class="c">y</span><span class="c">b</span><span class="c">o</span><span class="c">o</span><span class="c">k</span><span class="c">s</span></span></h2><p class="serif it tag">The brand in daily use</p></div>
+</section>
+<section class="sec-file paper" data-sec="05 — Brand Book &amp; Playbooks">
+  <div class="wrap">
+    <div class="file-top ">
+      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A brand book from which the communications playbook and the behavioural branding foundations and implementation can be drawn, with a meaningful translation into the marketing and sales book and into communication with clients and suppliers.</p></div>
+      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>We write the master reference first. From it we draw a set of practical playbooks, each written for the people who will use it: leadership, the Concierge team, sales and marketing, and the suppliers who deliver work under the brand&#x27;s name.</p><p class="body" data-reveal>Every principle comes with examples, scripts and real situations, so the team can apply it from the first day.</p></div>
+    </div>
+    <div class="file-mid ">
+      <div class="figure"><p class="mono label">Fig. 05</p><div class='fig-tree'><div class='root serif'><span class='mono'>The source</span>Master brand book</div><div class='branches'><div class='leaf' data-reveal><span class='mono'>Playbook 01</span><span class='serif'>Leadership</span></div><div class='leaf' data-reveal><span class='mono'>Playbook 02</span><span class='serif'>Concierge team</span></div><div class='leaf' data-reveal><span class='mono'>Playbook 03</span><span class='serif'>Sales &amp; marketing</span></div><div class='leaf' data-reveal><span class='mono'>Playbook 04</span><span class='serif'>Suppliers</span></div></div></div></div>
+      <div class="deliv-wrap"><p class="mono label">Deliverables on file</p><ol class='deliv'><li><span class='mono'>01</span><span>Master brand book</span></li><li><span class='mono'>02</span><span>Communications playbook</span></li><li><span class='mono'>03</span><span>Behavioural branding: foundations and implementation</span></li><li><span class='mono'>04</span><span>Client and supplier scripts</span></li><li><span class='mono'>05</span><span>Brand chapter of the marketing and sales book</span></li><li><span class='mono'>06</span><span>Digital and process communication standards</span></li><li><span class='mono'>07</span><span>Internal launch kit</span></li></ol></div>
+    </div>
+    <div class="impact"><p class="mono label">The impact</p><p class="serif scrub"><span class="w"><span>Every</span></span> <span class="w"><span>member</span></span> <span class="w"><span>of</span></span> <span class="w"><span>the</span></span> <span class="w"><span>team</span></span> <span class="w"><span>knows</span></span> <span class="w"><span>how</span></span> <span class="w"><span>the</span></span> <span class="w"><span>brand</span></span> <span class="w"><span>speaks</span></span> <span class="w"><span>and</span></span> <span class="w"><span>behaves,</span></span> <span class="w"><span>and</span></span> <span class="w"><span>clients</span></span> <span class="w"><span>and</span></span> <span class="w"><span>suppliers</span></span> <span class="w"><span>get</span></span> <span class="w"><span>the</span></span> <span class="w"><span>same</span></span> <span class="w"><span>quality</span></span> <span class="w"><span>of</span></span> <span class="w"><span>communication</span></span> <span class="w"><span>each</span></span> <span class="w"><span>time.</span></span> <span class="w"><span>Marketing</span></span> <span class="w"><span>and</span></span> <span class="w"><span>sales</span></span> <span class="w"><span>work</span></span> <span class="w"><span>from</span></span> <span class="w"><span>one</span></span> <span class="w"><span>consistent</span></span> <span class="w"><span>message.</span></span></p></div>
+  </div>
+</section>
+<section class="sec-cover" id="s6" data-sec="06 — Service &amp; Brand Alignment">
+  <div class="cover-clip"><video class="media" src="assets/video/handshake.mp4" poster="assets/img/poster-handshake.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><div class="shade"></div>
+  <div class="cover-num serif">06</div>
+  <div class="cover-txt"><p class="mono">Section 06 of 07</p><h2 class="display2"><span class="wd"><span class="c">S</span><span class="c">e</span><span class="c">r</span><span class="c">v</span><span class="c">i</span><span class="c">c</span><span class="c">e</span></span> <span class="wd"><span class="c">&amp;</span></span> <span class="wd"><span class="c">B</span><span class="c">r</span><span class="c">a</span><span class="c">n</span><span class="c">d</span></span> <span class="wd"><span class="c">A</span><span class="c">l</span><span class="c">i</span><span class="c">g</span><span class="c">n</span><span class="c">m</span><span class="c">e</span><span class="c">n</span><span class="c">t</span></span></h2><p class="serif it tag">Where the promise becomes a process</p></div>
+</section>
+<section class="sec-file forest" data-sec="06 — Service &amp; Brand Alignment">
+  <div class="wrap">
+    <div class="file-top rev">
+      <div class="brief" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">How the defined brand is reflected in service management, through a service blueprint matrix, requirements and processing.</p></div>
+      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>Many brand projects end once the guidelines are signed off. For a service business, this is the part that decides whether the brand holds.</p><p class="body" data-reveal>We map each core service from the client&#x27;s first call to the final report: what the client sees, what happens behind the scenes, and who is responsible at each step. We check every step against the brand promise, then write the requirements and processing rules so that the same standard is met whoever handles the request.</p></div>
+    </div>
+    <div class="file-mid rev wide">
+      <div class="figure"><p class="mono label">Fig. 06</p><div class='fig-blueprint'><div class='bp-row head'><span></span><span class='mono'>Stage 01 · First call</span><span class='mono'>Stage 02 · Review</span><span class='mono'>Stage 03 · Resolution</span><span class='mono'>Stage 04 · Final report</span></div><div class='bp-row'><span class='mono lane'>Client actions</span><span class='cell front' data-reveal>Calls or writes one number</span><span class='cell front' data-reveal>Answers a few precise questions</span><span class='cell front' data-reveal>Receives updates at agreed points</span><span class='cell front' data-reveal>Receives a closing report</span></div><div class='bp-row'><span class='mono lane'>Front stage</span><span class='cell front' data-reveal>Senior contact takes the brief</span><span class='cell front' data-reveal>Confirms scope and timing</span><span class='cell front' data-reveal>Single point of contact throughout</span><span class='cell front' data-reveal>Hands over and closes the file</span></div><div class='bp-row vis'><span class='mono lane'>Back stage</span><span class='cell' data-reveal>Request is logged and graded</span><span class='cell' data-reveal>Partners are briefed and checked</span><span class='cell' data-reveal>Specialists execute in parallel</span><span class='cell' data-reveal>File is archived and reviewed</span></div><div class='bp-row'><span class='mono lane'>Support</span><span class='cell' data-reveal>Request system and scripts</span><span class='cell' data-reveal>Supplier standards</span><span class='cell' data-reveal>Escalation rules</span><span class='cell' data-reveal>Quality measures</span></div><p class='mono note'>- - - Line of visibility: above it the client sees the work, below it the Concierge and its partners do it. Illustrative.</p></div></div>
+      <div class="deliv-wrap"><p class="mono label">Deliverables on file</p><ol class='deliv'><li><span class='mono'>01</span><span>Service map</span></li><li><span class='mono'>02</span><span>Service blueprint matrix</span></li><li><span class='mono'>03</span><span>Touchpoint standards</span></li><li><span class='mono'>04</span><span>Service requirements</span></li><li><span class='mono'>05</span><span>Processing and escalation rules</span></li><li><span class='mono'>06</span><span>Service quality measures</span></li></ol></div>
+    </div>
+    <div class="impact"><p class="mono label">The impact</p><p class="serif scrub"><span class="w"><span>The</span></span> <span class="w"><span>brand</span></span> <span class="w"><span>promise</span></span> <span class="w"><span>becomes</span></span> <span class="w"><span>part</span></span> <span class="w"><span>of</span></span> <span class="w"><span>the</span></span> <span class="w"><span>operating</span></span> <span class="w"><span>procedure.</span></span> <span class="w"><span>Requests</span></span> <span class="w"><span>are</span></span> <span class="w"><span>handled</span></span> <span class="w"><span>to</span></span> <span class="w"><span>one</span></span> <span class="w"><span>standard,</span></span> <span class="w"><span>and</span></span> <span class="w"><span>management</span></span> <span class="w"><span>can</span></span> <span class="w"><span>measure</span></span> <span class="w"><span>the</span></span> <span class="w"><span>service,</span></span> <span class="w"><span>improve</span></span> <span class="w"><span>it</span></span> <span class="w"><span>and</span></span> <span class="w"><span>scale</span></span> <span class="w"><span>it</span></span> <span class="w"><span>with</span></span> <span class="w"><span>confidence.</span></span></p></div>
+  </div>
+</section><section class="plate" data-sec="Plate V"><div class="plate-clip"><video class="media" src="assets/video/vessel.mp4" poster="assets/img/poster-vessel.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><p class="mono plate-cap">Plate V — Quiet</p></section>
+<section class="sec-cover" id="s7" data-sec="07 — Opening Launch Plan">
+  <div class="cover-clip"><video class="media" src="assets/video/envelope.mp4" poster="assets/img/poster-envelope.jpg" muted loop playsinline preload="metadata" data-autoplay ></video></div><div class="shade"></div>
+  <div class="cover-num serif">07</div>
+  <div class="cover-txt"><p class="mono">Section 07 of 07</p><h2 class="display2"><span class="wd"><span class="c">O</span><span class="c">p</span><span class="c">e</span><span class="c">n</span><span class="c">i</span><span class="c">n</span><span class="c">g</span></span> <span class="wd"><span class="c">L</span><span class="c">a</span><span class="c">u</span><span class="c">n</span><span class="c">c</span><span class="c">h</span></span> <span class="wd"><span class="c">P</span><span class="c">l</span><span class="c">a</span><span class="c">n</span></span></h2><p class="serif it tag">The first impression</p></div>
+</section>
+<section class="sec-file ink" data-sec="07 — Opening Launch Plan">
+  <div class="wrap">
+    <div class="file-top  big">
+      <div class="brief big" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A launch plan for the opening.</p></div>
+      <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>We launch in stages. The team comes first, so they can speak for the brand before anyone else hears of it. A selected circle of clients follows, by invitation, and the wider market comes last.</p><p class="body" data-reveal>Each stage has its own message, materials and measure of success.</p></div>
+    </div>
+    <div class="file-mid  wide">
+      <div class="figure"><p class="mono label">Fig. 07</p><div class='fig-phases'><div class='phase' data-reveal><span class='dot'></span><span class='mono'>Phase 01</span><span class='serif'>The team</span></div><div class='phase' data-reveal><span class='dot'></span><span class='mono'>Phase 02</span><span class='serif'>Selected clients</span></div><div class='phase' data-reveal><span class='dot'></span><span class='mono'>Phase 03</span><span class='serif'>The market</span></div><div class='phase then' data-reveal><span class='dot'></span><span class='mono'>Then</span><span class='serif it'>The first 30 days of follow-up and measurement</span></div></div></div>
+      <div class="deliv-wrap"><p class="mono label">Deliverables on file</p><ol class='deliv'><li><span class='mono'>01</span><span>Launch strategy and core messages</span></li><li><span class='mono'>02</span><span>Phased roll-out plan</span></li><li><span class='mono'>03</span><span>Internal launch</span></li><li><span class='mono'>04</span><span>Invitation programme</span></li><li><span class='mono'>05</span><span>Opening event concept</span></li><li><span class='mono'>06</span><span>Media and PR plan</span></li><li><span class='mono'>07</span><span>Launch materials</span></li><li><span class='mono'>08</span><span>The first 30 days</span></li></ol></div>
+    </div>
+    <div class="impact"><p class="mono label">The impact</p><p class="serif scrub"><span class="w"><span>The</span></span> <span class="w"><span>Concierge</span></span> <span class="w"><span>opens</span></span> <span class="w"><span>with</span></span> <span class="w"><span>a</span></span> <span class="w"><span>clear</span></span> <span class="w"><span>story</span></span> <span class="w"><span>and</span></span> <span class="w"><span>the</span></span> <span class="w"><span>right</span></span> <span class="w"><span>first</span></span> <span class="w"><span>clients,</span></span> <span class="w"><span>and</span></span> <span class="w"><span>its</span></span> <span class="w"><span>own</span></span> <span class="w"><span>people</span></span> <span class="w"><span>act</span></span> <span class="w"><span>as</span></span> <span class="w"><span>its</span></span> <span class="w"><span>first</span></span> <span class="w"><span>ambassadors.</span></span> <span class="w"><span>Demand</span></span> <span class="w"><span>builds</span></span> <span class="w"><span>while</span></span> <span class="w"><span>access</span></span> <span class="w"><span>stays</span></span> <span class="w"><span>selective.</span></span></p></div>
+  </div>
+</section>
+<section class="invest forest" data-sec="Investment">
+  <div class="wrap"><p class="mono label">08 — Investment</p><h2 class="h2">Investment</h2>
+  <div class="itable"><div class="irow head"><span class="mono">No.</span><span class="mono">Section</span><span class="mono">Scope</span><span class="mono">Investment</span></div>
+  <div class="irow"><span class="serif sage">01</span><span class="serif">Corporate Identity Guide</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">02</span><span class="serif">Brand Identity Guide</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">03</span><span class="serif">Branded Website</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">04</span><span class="serif">Branded Social Media</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">05</span><span class="serif">Brand Book &amp; Playbooks</span><span class="mono">7 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">06</span><span class="serif">Service &amp; Brand Alignment</span><span class="mono">6 deliverables</span><span class="blank"></span></div><div class="irow"><span class="serif sage">07</span><span class="serif">Opening Launch Plan</span><span class="mono">8 deliverables</span><span class="blank"></span></div>
+  <div class="irow total"><span></span><span class="mono">Total</span><span class="mono">47 deliverables</span><span class="blank strong"></span></div></div></div>
+</section>
+
+<section class="finale" data-sec="End of file">
+  <video class="media" src="assets/video/hero.mp4" poster="assets/img/poster-hero.jpg" muted loop playsinline preload="metadata" data-autoplay ></video>
+  <div class="shade"></div>
+  <div class="finale-inner"><p class="mono">End of file EC/26-11</p><h2 class="display"><span class="line"><span class="wd"><span class="c">E</span><span class="c">x</span><span class="c">e</span><span class="c">c</span><span class="c">u</span><span class="c">t</span><span class="c">i</span><span class="c">v</span><span class="c">e</span></span></span><span class="line it sage"><span class="wd"><span class="c">C</span><span class="c">o</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">e</span><span class="c">r</span><span class="c">g</span><span class="c">e</span></span></span></h2>
+  <p class="mono contact">[Agency name] · [Contact details]</p><p class="serif it sage">Confidential. Prepared exclusively for the founding team.</p></div>
+  <svg class="stamp" viewBox="0 0 200 200"><defs><path id="cp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="currentColor"/><circle cx="100" cy="100" r="60" fill="none" stroke="currentColor" stroke-width=".7"/><text font-family="Mono" font-size="11.2" letter-spacing="2.2" fill="currentColor"><textPath href="#cp">CONFIDENTIAL · FOR THE FOUNDING TEAM · FILE EC/26-11 · </textPath></text><text x="100" y="106" text-anchor="middle" font-family="Corm" font-size="30" font-style="italic" fill="currentColor">EC</text></svg>
+</section>
+</main>
+<script src="assets/js/gsap.min.js"></script><script src="assets/js/ScrollTrigger.min.js"></script>
+<script>window.CO={"ten": {"id": "ten", "name": "Ten Lifestyle Group", "group": "Concierge for banks", "logo": ["ten.png", 40], "img": "ten", "url": "https://www.tengroup.com", "model": "White-label concierge for banks", "facts": ["A travel and lifestyle concierge service working behind the brands of others.", "More than 50 corporate clients, most of them leading private banks, including Coutts, Barclays, HSBC and Standard Chartered.", "The Coutts programme alone grew to almost 10,000 requests a month.", "Ten reports a rise of around 15 points in client satisfaction (NPS)."], "launch": "Ten built its business as a service that carries its clients\u2019 names. The bank\u2019s brand is on the door; Ten\u2019s standard is in every reply.", "lesson": "Concierge has become one of the main reasons the best clients stay.", "note": ""}, "quint": {"id": "quint", "name": "Quintessentially", "group": "Concierge for banks", "logo": ["quint.svg", 46], "img": "quint", "url": "https://www.quintessentially.com", "model": "Corporate membership", "facts": ["Luxury lifestyle management for private and corporate members, running for 25 years.", "Corporate membership with 24/7 support.", "An account manager watches usage and quality.", "Clients choose their own brand, a co-brand or Quintessentially\u2019s."], "launch": "The same service is offered under three naming models, so the experience has to stay identical whichever name the member sees.", "lesson": "One brand has to own the whole experience, whoever\u2019s name is on it.", "note": ""}, "crisis24": {"id": "crisis24", "name": "Crisis24", "group": "Critical services", "logo": ["crisis24.svg", 46], "img": "crisis24", "url": "https://www.crisis24.com", "model": "Crisis and risk management", "facts": ["Evacuation, security and crisis assistance for companies and governments.", "Describes itself as a global leader in crisis and risk management."], "launch": "In 2024 it gathered its most exclusive services into a single named division, so its top clients deal with one door.", "lesson": "What these clients pay for is a plan prepared in advance.", "note": ""}, "isos": {"id": "isos", "name": "International SOS", "group": "Critical services", "logo": ["isos.png", 40], "img": "isos", "url": "https://www.internationalsos.com", "model": "Health and security risk services", "facts": ["Health and security risk management for organisations and their people.", "Evacuation, security and crisis assistance in unstable regions."], "launch": "In 2014 it refreshed its brand and rolled it out across 89 countries, keeping the promise its clients already relied on.", "lesson": "What these clients pay for is a plan prepared in advance.", "note": ""}, "air": {"id": "air", "name": "Air Partner", "group": "Critical services", "logo": ["AIR PARTNER", 0], "img": "airpartner", "url": "https://www.airpartner.com", "model": "Aviation in difficult conditions", "facts": ["Negotiates slots, fuel, handling and visas for urgent flights.", "In one case it had an aircraft on the ground 19 hours after the client gave the order."], "launch": "Air Partner is now part of Wheels Up; its old address leads to the Wheels Up site shown here.", "lesson": "Speed is only possible because the routes, permits and partners were prepared before the call.", "note": "airpartner.com now redirects to wheelsup.com"}, "nbk": {"id": "nbk", "name": "National Bank of Kuwait", "group": "Business concierge in the region", "logo": ["nbk.svg", 44], "img": "nbk", "url": "https://www.nbk.com", "model": "Business Concierge", "facts": ["Its Business Concierge handles ministry paperwork, visas, deliveries and company set-up for business clients."], "launch": "The service sits inside the bank\u2019s business offer rather than as a separate brand.", "lesson": "The most valued service takes bureaucracy off the client\u2019s desk.", "note": ""}, "cbq": {"id": "cbq", "name": "Commercial Bank of Qatar", "group": "Business concierge in the region", "logo": ["cbq.svg", 44], "img": "cbq", "url": "https://www.cbq.qa", "model": "Trade specialists on call", "facts": ["Sends a trade specialist to the client\u2019s office to prepare complex import and export documents."], "launch": "The service is delivered by people who come to the client, not by a form the client fills in.", "lesson": "The most valued service takes bureaucracy off the client\u2019s desk.", "note": ""}};</script>
+<script>(function(){
+const RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s,c=document)=>c.querySelector(s), $$ = (s,c=document)=>[...c.querySelectorAll(s)];
+gsap.registerPlugin(ScrollTrigger);
+
+const lenis=null;
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href')); if(t){e.preventDefault(); t.scrollIntoView({behavior:'smooth'});}}));
+
+/* videos: play only when visible */
+const vids = $$('video[data-autoplay]');
+const io = new IntersectionObserver(es=>es.forEach(e=>{const v=e.target; if(e.isIntersecting){v.preload='auto'; const p=v.play(); p&&p.catch(()=>{});} else v.pause();}),{rootMargin:'200px'});
+vids.forEach(v=>{v.muted=true; io.observe(v);});
+
+/* loader */
+function intro(){
+  document.body.classList.remove('loading');
+  if(lenis) lenis.start();
+  const tl = gsap.timeline();
+  tl.from('.hero .media',{scale:1.18,duration:2.4,ease:'power3.out'},0)
+    .from('.hero .display .c',{yPercent:110,duration:1.1,ease:'power4.out',stagger:.035},.2)
+    .from('.hero .kicker, .hero .lead, .hero .meta, .scroll-cue',{opacity:0,y:30,duration:1,stagger:.12,ease:'power3.out'},.8)
+    .add(()=>$('.hero .redact')&&$('.hero .redact').classList.add('open'),1.8);
+}
+if(RM){ $('#loader').remove(); document.body.classList.remove('loading'); if(lenis)lenis.start(); }
+else{
+  const txt='OPENING FILE EC/26-11 · CLASSIFICATION: CONFIDENTIAL';
+  const el=$('#ld-type'), n=$('#ld-n'); let i=0;
+  const typer=setInterval(()=>{el.textContent=txt.slice(0,++i); if(i>=txt.length)clearInterval(typer);},28);
+  const prog={v:0};
+  const ltl=gsap.timeline({onComplete:()=>{gsap.to('#loader',{yPercent:-100,duration:1.1,ease:'power4.inOut',onComplete:()=>$('#loader').remove()}); intro();}});
+  ltl.to('.ld-bars i',{scaleX:1,duration:.9,stagger:.18,ease:'power2.inOut'},0)
+     .to(prog,{v:100,duration:2,ease:'power1.inOut',onUpdate:()=>n.textContent=String(Math.round(prog.v)).padStart(2,'0')},0)
+     .to('.ld-bars i',{transformOrigin:'right',scaleX:0,duration:.7,stagger:.1,ease:'power3.in'},2.05);
+}
+
+/* ui: progress + section label */
+const pct=$('#ui-pct'), bar=$('#prog'), lab=$('#ui-sec');
+ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{pct.textContent=Math.round(s.progress*100); bar.style.height=(s.progress*100)+'%';}});
+$$('[data-sec]').forEach(s=>ScrollTrigger.create({trigger:s,start:'top 50%',end:'bottom 50%',onToggle:st=>{if(st.isActive) lab.textContent=s.dataset.sec;}}));
+
+/* research modal */
+const modal=$('#comodal');
+if(modal){
+  let last=null;
+  const open=id=>{const c=window.CO[id]; if(!c) return; last=document.activeElement;
+    $('#cm-img').src='assets/co/'+c.img+'.jpg'; $('#cm-img').alt=c.name+' website';
+    const lg=$('#cm-logo'); lg.textContent=''; if(c.logo[1]===0){const s=document.createElement('span');s.className='logo-word';s.textContent=c.logo[0];lg.appendChild(s);} else {const im=document.createElement('img');im.src='assets/logos/'+c.logo[0];im.alt='';lg.appendChild(im);}
+    $('#cm-group').textContent=c.group; $('#cm-name').textContent=c.name; $('#cm-model').textContent=c.model;
+    const ul=$('#cm-facts'); ul.textContent=''; c.facts.forEach(f=>{const li=document.createElement('li');li.textContent=f;ul.appendChild(li);});
+    $('#cm-launch').textContent=c.launch; $('#cm-lesson').textContent=c.lesson; $('#cm-link').href=c.url; $('#cm-note').textContent=c.note||'';
+    modal.hidden=false; document.body.style.overflow='hidden'; $('.cm-panel').scrollTop=0;
+    if(!RM) gsap.fromTo('.cm-panel',{y:40,opacity:0},{y:0,opacity:1,duration:.6,ease:'power3.out'});
+    $('.cm-x').focus();};
+  const close=()=>{modal.hidden=true; document.body.style.overflow=''; if(last) last.focus();};
+  $$('.cocard').forEach(b=>b.addEventListener('click',()=>open(b.dataset.co)));
+  $$('[data-close]',modal).forEach(b=>b.addEventListener('click',close));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden) close();});
+}
+
+if(RM) return;
+
+/* hero parallax out */
+gsap.to('.hero-inner',{yPercent:-30,opacity:0,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('.hero .media',{yPercent:18,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+/* word scrub */
+$$('.scrub').forEach(p=>{
+  gsap.to($$('.w>span',p),{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:p,start:'top 80%',end:'bottom 45%',scrub:true}});
+});
+$$('.turn').forEach(t=>gsap.from($$('.w>span',t),{yPercent:110,duration:1.2,stagger:.08,ease:'power4.out',scrollTrigger:{trigger:t,start:'top 85%'}}));
+
+/* generic reveals */
+$$('[data-reveal]').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+
+/* plates: clip open + zoom */
+$$('.plate').forEach(p=>{
+  const clip=$('.plate-clip',p), m=$('.media',p);
+  const tl=gsap.timeline({scrollTrigger:{trigger:p,start:'top bottom',end:'bottom bottom',scrub:true}});
+  tl.to(clip,{clipPath:'inset(0% 0% 0% 0%)',ease:'none'},0).to(m,{scale:1,ease:'none'},0);
+  gsap.from($('.plate-cap',p),{opacity:0,x:-30,duration:1,scrollTrigger:{trigger:p,start:'center 70%'}});
+});
+
+/* sticky media parallax */
+$$('.sticky-media .media, .media-frame .media').forEach(m=>gsap.fromTo(m,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:m.closest('section'),start:'top bottom',end:'bottom top',scrub:true}}));
+
+/* journey: line draws as it scrolls through (no pin) */
+const jp=$('.journey-pin');
+if(jp){
+  const nodes=$$('.node',jp), line=$('.track-line line',jp);
+  gsap.timeline({scrollTrigger:{trigger:jp,start:'top 75%',end:'bottom 55%',scrub:true,
+    onUpdate:s=>nodes.forEach((n,i)=>n.classList.toggle('on',s.progress>=i/4+.02))}}).to(line,{strokeDashoffset:0,ease:'none'});
+}
+
+/* scope dots */
+const mx=$('.matrix');
+if(mx) gsap.to($$('.mrow .dot',mx),{scale:1,duration:.5,stagger:.025,ease:'back.out(2)',scrollTrigger:{trigger:mx,start:'top 70%'}});
+
+/* section covers */
+$$('.sec-cover').forEach(c=>{
+  const tl=gsap.timeline({scrollTrigger:{trigger:c,start:'top 85%',end:'top 10%',scrub:true}});
+  tl.to($('.cover-clip',c),{clipPath:'inset(0% 0% 0% 0%)',ease:'none'},0)
+    .fromTo($('.media',c),{scale:1.3},{scale:1.05,ease:'none'},0)
+    .fromTo($('.cover-num',c),{yPercent:40,opacity:0},{yPercent:0,opacity:1,ease:'none'},0);
+  gsap.from($$('.display2 .c',c),{yPercent:115,duration:1,stagger:.025,ease:'power4.out',scrollTrigger:{trigger:c,start:'top 30%'}});
+  gsap.from($$('.cover-txt .mono, .cover-txt .tag',c),{opacity:0,y:20,duration:1,stagger:.15,scrollTrigger:{trigger:c,start:'top 30%'}});
+  gsap.to($('.media',c),{yPercent:12,ease:'none',scrollTrigger:{trigger:c,start:'top top',end:'bottom top',scrub:true}});
+});
+
+/* figures */
+$$('.fig-triad').forEach(f=>gsap.to($$('.draw',f),{strokeDashoffset:0,duration:2,stagger:.3,ease:'power2.inOut',scrollTrigger:{trigger:f,start:'top 80%'}}));
+$$('.fig-pillars').forEach(f=>gsap.from($$('.pillar',f),{scaleY:0,duration:1.2,stagger:.2,ease:'power3.out',scrollTrigger:{trigger:f,start:'top 80%'}}));
+$$('.count').forEach(c=>{const to=+c.dataset.to, o={v:0}; gsap.to(o,{v:to,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 85%'},onUpdate:()=>c.textContent=String(Math.round(o.v)).padStart(2,'0')});});
+$$('.fig-phases').forEach(f=>gsap.from(f,{'--w':0,duration:1,scrollTrigger:{trigger:f,start:'top 80%'}}));
+
+/* refresh when media loads */
+window.addEventListener('load',()=>ScrollTrigger.refresh());
+})();
+</script>
+</body></html>
