@@ -256,7 +256,26 @@ a{color:inherit;text-decoration:none}
 .inv-split{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}
 .inv-split .irow{grid-template-columns:60px minmax(0,1fr) 170px minmax(140px,260px)}
 @media (max-width:900px){.inv-split .irow{grid-template-columns:40px minmax(0,1fr) 110px}}
-.understanding .sticky-media .media{object-position:66% 0;transform-origin:60% 0}
+
+
+/* understanding: full video frame */
+.understanding .split{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}
+.understanding .sticky-media{height:auto;aspect-ratio:16/9}
+.understanding .sticky-media .media{transform:none}
+/* journey: pinned, stage-by-stage */
+.journey .wrap{padding-top:clamp(50px,7vh,80px);padding-bottom:clamp(40px,6vh,70px)}
+.journey .h2{font-size:clamp(40px,4.6vw,84px);margin-bottom:10px}
+.journey .track{margin-top:36px}
+.journey .node{cursor:pointer;padding-top:100px}
+.journey .node:focus-visible{outline:1px solid var(--moss);outline-offset:8px}
+.journey .node h3{font-size:clamp(30px,2.8vw,48px);margin:8px 0 10px}
+.jstrip{margin-top:34px}
+.jimg{aspect-ratio:16/10;clip-path:inset(100% 0 0 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.jimg.on{clip-path:inset(0 0 0 0)}
+.jimg img{transform:scale(1.12);transition:transform 2.2s cubic-bezier(.2,.6,.2,1)}.jimg.on img{transform:scale(1)}
+.journey .stage-legend{margin-top:26px}
+@media (prefers-reduced-motion:reduce){.jimg{clip-path:none}.jimg img{transform:none}}
+.journey .track-line{left:42px;right:calc((100% - 120px)/4 - 42px);width:auto}
 </style></head>
 <body class="loading">
 <div class="grain"></div>
@@ -312,8 +331,8 @@ a{color:inherit;text-decoration:none}
       <p class="mono label">Infographic — The request lifecycle</p>
       <h2 class="h2">How a request <i class="moss">travels</i></h2>
       <div class="track"><svg class="track-line" viewBox="0 0 1000 4" preserveAspectRatio="none"><line x1="0" y1="2" x2="1000" y2="2"/></svg>
-      <div class="node" data-i="0"><span class="ring serif">1</span><span class="mono">Stage 01</span><h3 class="serif">Receive</h3><p class="body">A senior executive meets the team and files the request.</p></div><div class="node" data-i="1"><span class="ring serif">2</span><span class="mono">Stage 02</span><h3 class="serif">Review</h3><p class="body">The request is assessed at a senior level.</p></div><div class="node" data-i="2"><span class="ring serif">3</span><span class="mono">Stage 03</span><h3 class="serif">Resolve</h3><p class="body">The Concierge acts through its own reach and trusted partners.</p></div><div class="node" data-i="3"><span class="ring serif">4</span><span class="mono">Stage 04</span><h3 class="serif">Close</h3><p class="body">The client receives a final report, and the file is closed.</p></div></div>
-      <div class="jstrip"><figure class="clipimg r45" data-clip><img src="assets/img/walnut.jpg" alt="" loading="lazy"><figcaption class="mono">01 · Receive</figcaption></figure><figure class="clipimg r45" data-clip><img src="assets/img/reading.jpg" alt="" loading="lazy"><figcaption class="mono">02 · Review</figcaption></figure><figure class="clipimg r45" data-clip><img src="assets/img/jetcabin.jpg" alt="" loading="lazy"><figcaption class="mono">03 · Resolve</figcaption></figure><figure class="clipimg r45" data-clip><img src="assets/img/envelope.jpg" alt="" loading="lazy"><figcaption class="mono">04 · Close</figcaption></figure></div>
+      <div class="node" data-i="0" role="button" tabindex="0" aria-label="Stage 1: Receive"><span class="ring serif">1</span><span class="mono">Stage 01</span><h3 class="serif">Receive</h3><p class="body">A senior executive meets the team and files the request.</p></div><div class="node" data-i="1" role="button" tabindex="0" aria-label="Stage 2: Review"><span class="ring serif">2</span><span class="mono">Stage 02</span><h3 class="serif">Review</h3><p class="body">The request is assessed at a senior level.</p></div><div class="node" data-i="2" role="button" tabindex="0" aria-label="Stage 3: Resolve"><span class="ring serif">3</span><span class="mono">Stage 03</span><h3 class="serif">Resolve</h3><p class="body">The Concierge acts through its own reach and trusted partners.</p></div><div class="node" data-i="3" role="button" tabindex="0" aria-label="Stage 4: Close"><span class="ring serif">4</span><span class="mono">Stage 04</span><h3 class="serif">Close</h3><p class="body">The client receives a final report, and the file is closed.</p></div></div>
+      <div class="jstrip"><figure class="clipimg jimg" data-i="0"><img src="assets/img/walnut.jpg" alt="" loading="lazy"><figcaption class="mono">01 · Receive</figcaption></figure><figure class="clipimg jimg" data-i="1"><img src="assets/img/reading-hands.jpg" alt="" loading="lazy"><figcaption class="mono">02 · Review</figcaption></figure><figure class="clipimg jimg" data-i="2"><img src="assets/img/jetcabin.jpg" alt="" loading="lazy"><figcaption class="mono">03 · Resolve</figcaption></figure><figure class="clipimg jimg" data-i="3"><img src="assets/img/envelope.jpg" alt="" loading="lazy"><figcaption class="mono">04 · Close</figcaption></figure></div>
       <div class="stage-legend mono"><span>Front stage → seen by the client</span><span>Back stage → handled by the Concierge and its partners</span></div>
     </div>
   </div>
@@ -428,7 +447,7 @@ a{color:inherit;text-decoration:none}
     <div class="file-top  big">
       <div class="ft-text">
         <div class="brief big" data-reveal><span class="mono blabel">Request on file</span><p class="serif it">A website that carries the brand.</p></div>
-        <figure class="clipimg wide" data-clip><img src="assets/img/reading.jpg" alt="" loading="lazy"></figure>
+        <figure class="clipimg wide" data-clip><img src="assets/img/reading-hands-wide.jpg" alt="" loading="lazy"></figure>
         <div class="approach-txt"><p class="mono label">Our approach</p><p class="body" data-reveal>A senior visitor decides within seconds whether a site is credible. Ours has to win that judgement, explain the offer plainly and make the first request easy.</p><p class="body" data-reveal>We design the visitor&#x27;s journey before the pages, write the content in the brand&#x27;s own voice, and build a site that reads as calmly on a phone as on a large screen.</p></div>
       </div>
       
@@ -634,16 +653,19 @@ $$('[data-clip]').forEach(f=>{const im=$('img',f);
 });
 
 /* sticky media parallax */
-$$('.sticky-media .media, .media-frame .media').forEach(m=>gsap.fromTo(m,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:m.closest('section'),start:'top bottom',end:'bottom top',scrub:true}}));
+$$('.sticky-media .media:not(.understanding .media), .media-frame .media').forEach(m=>gsap.fromTo(m,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:m.closest('section'),start:'top bottom',end:'bottom top',scrub:true}}));
 
-/* journey: line draws as it scrolls through (no pin) */
+/* journey: pinned on desktop; line fills, stages and their photos switch on; nodes are clickable */
 const jp=$('.journey-pin');
 if(jp){
-  const nodes=$$('.node',jp), line=$('.track-line line',jp);
-  gsap.timeline({scrollTrigger:{trigger:jp,start:'top 75%',end:'bottom 55%',scrub:true,
-    onUpdate:s=>nodes.forEach((n,i)=>n.classList.toggle('on',s.progress>=i/4+.02))}}).to(line,{strokeDashoffset:0,ease:'none'});
+  const nodes=$$('.node',jp), imgs=$$('.jimg',jp), line=$('.track-line line',jp);
+  const setStage=p=>{nodes.forEach((n,i)=>n.classList.toggle('on',p>=i/4+.01)); imgs.forEach((f,i)=>f.classList.toggle('on',p>=i/4+.01));};
+  const desk=window.innerWidth>900 && window.innerHeight>620;
+  const st=ScrollTrigger.create({trigger:jp,start:desk?'top top':'top 70%',end:desk?'+=180%':'bottom 60%',pin:desk,scrub:desk?.6:true,
+    animation:gsap.fromTo(line,{strokeDashoffset:1000},{strokeDashoffset:0,ease:'none'}),onUpdate:s=>setStage(s.progress)});
+  const go=i=>{const y=st.start+(st.end-st.start)*Math.min(.99,(i+.35)/4);window.scrollTo({top:y,behavior:'smooth'});};
+  nodes.forEach((n,i)=>{n.addEventListener('click',()=>go(i));n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(i);}});});
 }
-
 /* scope dots */
 const mx=$('.matrix');
 if(mx) gsap.to($$('.mrow .dot',mx),{scale:1,duration:.5,stagger:.025,ease:'back.out(2)',scrollTrigger:{trigger:mx,start:'top 70%'}});
